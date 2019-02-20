@@ -11,9 +11,9 @@ All four enzymes are topologically similar.
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycans.
 
 ## Target Validation
-
+To be added
 ## Biological Assays
-
+To be added
 ## Literature Inhibitors
 
 Novel Pyrazolopyrimidine based MurC inhibitors have been reported [CHEMBL3355659](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3355659) derived from a high-throughput screening hit [DOI](http://dx.doi.org/10.1021/cb500360c). Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants.
