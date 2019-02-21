@@ -24,7 +24,9 @@ A virtual screening campaign combining three-dimensional structure-based pharmac
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL562422.png" alt="CHEMBL562422" width="550"/>
 
-This work has been continued [DOI](https://doi.org/10.1016/j.bmc.2014.05.058) to improve activity against all Escherichia coli MurC–MurF enzymes to afford [CHEMBL3310464](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3310464).
+This work has been continued [DOI](https://doi.org/10.1016/j.bmc.2014.05.058) to improve activity against all Escherichia coli MurC–MurF enzymes to afford [CHEMBL3310464](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3310464). Steady-state kinetics studies suggested this class to act as competitive inhibitors of the MurD enzyme towards d-Glu.
+
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL3310464.png" alt="CHEMBL3310464" width="500"/>
 
 Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against Escherichia coli and Staphylococcus aureus (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
 
