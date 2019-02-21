@@ -41,8 +41,6 @@ Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi
 
 
 
-
-
 Structures
 ------
 
