@@ -23,7 +23,7 @@ Radio-labeled precursor incorporation showed these compounds selectively inhibit
 Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against Escherichia coli and Staphylococcus aureus (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
 
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="200"/>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="240"/>
 
 
 
