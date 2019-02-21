@@ -20,6 +20,12 @@ Novel Pyrazolopyrimidine based inhibitors of Pseudomonas aeruginosa MurC  have b
 
 Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants.
 
+A series of phosphorylated hydroxyethylamines have been evaluated for inhibitory activity against Mur ligases. The most potent inhibitor [CHEMBL473552](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL473552)had an IC50 of 6 μM on MurE.
+
+
+
+
+
 A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations [DOI](https://doi.org/10.1016/j.bmcl.2009.03.141) identified benzene 1,3-dicarboxylic acid derivatives shown to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL562422.png" alt="CHEMBL562422" width="550"/>
