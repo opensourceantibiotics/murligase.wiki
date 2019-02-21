@@ -20,7 +20,7 @@ Novel Pyrazolopyrimidine based inhibitors of Pseudomonas aeruginosa MurC  have b
 
 Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants.
 
-A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations [DOI](https://doi.org/10.1016/j.bmcl.2009.03.141) identified benzene 1,3-dicarboxylic acid derivatives and found to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
+A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations [DOI](https://doi.org/10.1016/j.bmcl.2009.03.141) identified benzene 1,3-dicarboxylic acid derivatives shown to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL562422.png" alt="CHEMBL562422" width="550"/>
 
@@ -31,7 +31,7 @@ This work has been continued [DOI](https://doi.org/10.1016/j.bmc.2014.05.058) to
 Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against Escherichia coli and Staphylococcus aureus (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
 
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="250"/>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="300"/>
 
 
 
