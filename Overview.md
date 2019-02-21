@@ -22,12 +22,12 @@ Radio-labeled precursor incorporation showed these compounds selectively inhibit
 
 A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations [DOI](https://doi.org/10.1016/j.bmcl.2009.03.141) identified benzene 1,3-dicarboxylic acid derivatives and found to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL562422.png" alt="CHEMBL562422" width="200"/>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL562422.png" alt="CHEMBL562422" width="550"/>
 
 Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against Escherichia coli and Staphylococcus aureus (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
 
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="240"/>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="250"/>
 
 
 
