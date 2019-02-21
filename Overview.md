@@ -22,9 +22,9 @@ Radio-labeled precursor incorporation showed these compounds selectively inhibit
 
 A series of phosphorylated hydroxyethylamines have been evaluated for inhibitory activity against Mur ligases. The most potent inhibitor [CHEMBL473552](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL473552)had an IC50 of 6 μM on MurE.
 
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL473552.png" alt="CHEMBL473552" width="250"/>
 
-
-
+<br>
 
 A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations [DOI](https://doi.org/10.1016/j.bmcl.2009.03.141) identified benzene 1,3-dicarboxylic acid derivatives shown to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
 
