@@ -20,6 +20,11 @@ Novel Pyrazolopyrimidine based inhibitors of Pseudomonas aeruginosa MurC  have b
 
 Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants.
 
+Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against Escherichia coli and Staphylococcus aureus (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
+
+
+
+
 
 
 
