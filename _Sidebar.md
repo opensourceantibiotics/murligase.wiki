@@ -1,5 +1,4 @@
-### Background
-[[Overview]]
+### [[Overview]]
 
 ### Target Validation
 
