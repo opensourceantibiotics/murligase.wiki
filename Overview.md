@@ -42,8 +42,10 @@ Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="300"/>
 
+In general the majority of MurD inhibitors reported to date fail to show robust antibacterial activity, with poor cell penetration thought to be a common issue.
 
 For many of these inhibitors the crystal structures have been [determined](http://www.rcsb.org/pdb/results/results.do?tabtoshow=Current&qrid=4C40CDCA), and a selection are shown overlaid below (inhibitors coloured magenta). These inhibitors occupy the UMA binding site.
 
 ![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/knownInhibitors.png)
 
+The activities of known inhibitors of  Escherichia coli MurD have been evaluated against the MurD enzymes from Staphylococcus aureus, Streptococcus pneumoniae, Borrelia burgdorferi and Mycobacterium tuberculosis [DOI](https://doi.org/10.1016/j.bcp.2012.06.006). Many of the E. coli MurD inhibitors were less potent against the other four species.
