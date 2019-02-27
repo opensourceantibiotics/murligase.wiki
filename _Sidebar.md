@@ -2,7 +2,7 @@
 
 ### [[Target Validation]]
 
-### Biological Assays
+### [[Biological Assays]]
 
 ### Screening Activities
 [[Current Status of Screening]]
