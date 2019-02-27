@@ -1,4 +1,4 @@
-The Mur Ligase enzymes are excellent antibacterial targets because they are essential for bacterial survival, and the enzymes are conserved across a number of important bacteria, in addition they are absent in eukaryotics [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/4552998?dopt=Abstract) and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/10464212?dopt=Abstract).
+The Mur Ligase enzymes are excellent antibacterial targets because they are essential for bacterial survival, and the enzymes are conserved across a number of important bacteria, in addition they are absent in eukaryotics [PubMed link](https://www.ncbi.nlm.nih.gov/pubmed/4552998?dopt=Abstract) and [PubMed link](https://www.ncbi.nlm.nih.gov/pubmed/10464212?dopt=Abstract).
 
 [CHEMBL3355659](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3355659) is an inhibitor of Pseudomonas aeruginosa MurC derived from a high-throughput screening hit [DOI](http://dx.doi.org/10.1021/cb500360c). 
 
