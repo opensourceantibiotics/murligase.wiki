@@ -47,8 +47,3 @@ For many of these inhibitors the crystal structures have been [determined](http:
 
 ![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/knownInhibitors.png)
 
-
-Structures
-------
-
-CHEMBL3355659 InChiKey = MOLGZLFXZJMRCB-OAHLLOKOSA-N
