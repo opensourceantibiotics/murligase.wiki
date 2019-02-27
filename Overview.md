@@ -15,10 +15,6 @@ The enzyme mechanism has been studied [DOI](http://dx.doi.org/10.1006/jmbi.1999.
 ![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/substratebinding.png)
 
 
-## Target Validation
-To be added
-## Biological Assays
-To be added
 ## Literature Inhibitors
 
 Novel Pyrazolopyrimidine based inhibitors of Pseudomonas aeruginosa MurC  have been reported [CHEMBL3355659](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3355659) derived from a high-throughput screening hit [DOI](http://dx.doi.org/10.1021/cb500360c). 
