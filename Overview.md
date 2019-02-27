@@ -9,7 +9,7 @@ All four enzymes are topologically similar.
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycans.
 
 ## Structure of Enzyme
-The enzyme mechanism has been studied [DOI](http://dx.doi.org/10.1006/jmbi.1999.2800) and multiple crystal structures published. The image below shows PDB code [3uag](https://www.rcsb.org/structure/3uag) highlighting the position of ADP (coloured blue) and UDP-N-acetylmuramoyl-L-alanine (UMA coloured green).
+The enzyme mechanism has been studied [DOI](http://dx.doi.org/10.1006/jmbi.1999.2800) and multiple crystal structures published. The image below shows PDB code [3uag](https://www.rcsb.org/structure/3uag) highlighting the position of ADP (coloured blue) and UDP-N-acetylmuramoyl-L-alanine (UMA coloured green) for MurD Escherichia coli (strain K12).
 
 
 ![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/substratebinding.png)
@@ -46,6 +46,10 @@ Dual Inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2151317.png" alt="CHEMBL2151317" width="300"/>
 
+
+For many of these inhibitors the crystal structures have been [determined](http://www.rcsb.org/pdb/results/results.do?tabtoshow=Current&qrid=4C40CDCA), and a selection are shown overlaid below (inhibitors coloured magenta). These inhibitors occupy the UMA binding site.
+
+![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/knownInhibitors.png)
 
 
 Structures
