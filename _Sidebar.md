@@ -1,6 +1,6 @@
 ### [[Overview]]
 
-### Target Validation
+### [[Target Validation]]
 
 ### Biological Assays
 
