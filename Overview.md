@@ -14,6 +14,7 @@ The enzyme mechanism has been studied [DOI](http://dx.doi.org/10.1006/jmbi.1999.
 
 ![substrateBound](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/substratebinding.png)
 
+You can view the [3D structure of the enzyme here](https://opensourceantibiotics.github.io/murligase/3uag.html).
 
 ## Literature Inhibitors
 
