@@ -32,3 +32,6 @@ Fragment 373 makes several important interactions. In this case the protonated p
 This can be seen more clearly in the site view below.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/373siteview.png" alt="Frag373" width="600"/>
+
+
+You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/373.html).
