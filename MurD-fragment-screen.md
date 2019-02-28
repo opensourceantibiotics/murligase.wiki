@@ -25,3 +25,10 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 ### Fragment 373
 
 Fragment 373 makes several important interactions.
+
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag373interactions.png" alt="Frag373" width="600"/>
+
+This can be seen more clearly in the site view below.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/373siteview.png" alt="Frag373" width="600"/>
