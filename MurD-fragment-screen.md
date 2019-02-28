@@ -35,3 +35,5 @@ This can be seen more clearly in the site view below.
 
 
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/373.html).
+
+### Fragment 374
