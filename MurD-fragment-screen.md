@@ -8,6 +8,8 @@ In contrast to the [known inhibitors](https://github.com/opensourceantibiotics/m
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MURDfrags_substrates.png" alt="MURDfrags" width="600"/>
 
+It needs to born in mind that since the fragments are binding to a pocket adjacent to the substrate binding site they may not act as inhibitors. The binding may have no functional significance. However it may be possible to build on the fragments towards the substrate binding site.
+
 ### Fragment 349
 
 Fragment 349 makes few binding interactions, the atoms with blue highlighting are solvent exposed with the protonated piperazine nitrogen hydrogen bonding to water.  Ile147 sits over the aromatic ring and the nitrile points towards Lys330.
