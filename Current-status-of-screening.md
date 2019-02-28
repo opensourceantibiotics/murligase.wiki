@@ -7,7 +7,7 @@ MRCt (LifeArc) have developed an HTS for MurC and identified hits. These hits we
 
 MurD
 -----
-X-chem screen, run by Dom Bellini. Re-screening? 4 hits on Fragalysis? Ian Gilbert says they are not tractable for elaboration, so is doing a new NMR screen. 
+X-chem fragment screen, run by Dom Bellini at Diamond. 4 hits on Fragalysis? Ian Gilbert says they are not tractable for elaboration, so is doing a new NMR screen. 
 There have been 3-4 other frag screens, but not known?  PaulB has already found a decent way to go
 
 
