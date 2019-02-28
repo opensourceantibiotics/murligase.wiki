@@ -24,7 +24,7 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 
 ### Fragment 373
 
-Fragment 373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 and the the phenyl ring is sandwiched between Ile147 and a methylene of Lys311.
+Fragment 373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 and the the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311
 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag373interactions.png" alt="Frag373" width="600"/>
