@@ -43,3 +43,5 @@ Fragment 374 binds in a similar fashion to fragment 373. In this case one of the
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag374interactions.png" alt="Frag374" width="600"/>
 
 This can be seen more clearly in the site view below.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/374siteview.png" alt="Frag374" width="600"/>
