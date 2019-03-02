@@ -24,7 +24,7 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 
 ### Fragment 373
 
-Fragment 373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 with much of the piperazine solvent exposed. The the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311.
+Fragment 373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 with much of the piperazine solvent exposed. The phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311.
 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag373interactions.png" alt="Frag373" width="600"/>
@@ -38,7 +38,7 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 
 ### Fragment 374
 
-Fragment 374 binds in a similar fashion to fragment 373. In this case one of the hydroxyls interacts with Glu132 and the the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311. The other hydroxyl and one of the urea NH form hydrogen bonds to waters 337 and 341. There is also a second fragment molecule bound to the surface remote from the site the other fragments bind.
+Fragment 374 binds in a similar fashion to fragment 373. In this case one of the hydroxyls interacts with Glu132 and the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311. The other hydroxyl and one of the urea NH form hydrogen bonds to waters 337 and 341. There is also a second fragment molecule bound to the surface remote from the site the other fragments bind.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag374interactions.png" alt="Frag374" width="600"/>
 
@@ -51,3 +51,8 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 
 
 ### Fragment 378
+
+
+Fragment 379 binds in a similar fashion the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The amide carbonyl forms a hydrogen bond with the backbone NH of Lys311.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag374interactions.png" alt="Frag374" width="600"/>
