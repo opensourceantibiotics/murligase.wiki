@@ -40,3 +40,6 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 
 Fragment 374 binds in a similar fashion to fragment 373. In this case one of the hydroxyls interacts with Glu132 and the the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311.
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag374interactions.png" alt="Frag374" width="600"/>
+
+This can be seen more clearly in the site view below.
