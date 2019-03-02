@@ -55,3 +55,9 @@ You can view and rotate the [3D structure of the enzyme with fragment bound here
 Fragment 378 binds in a similar fashion the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The amide carbonyl forms a hydrogen bond with the backbone NH of Lys311.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag378interactions.png" alt="Frag378" width="600"/>
+
+
+This can be seen more clearly in the site view below.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/378siteview.png" alt="Frag378" width="600"/>
+
