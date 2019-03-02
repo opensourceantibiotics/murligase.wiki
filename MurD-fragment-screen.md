@@ -45,3 +45,6 @@ Fragment 374 binds in a similar fashion to fragment 373. In this case one of the
 This can be seen more clearly in the site view below.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/374siteview.png" alt="Frag374" width="600"/>
+
+
+You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/374.html).
