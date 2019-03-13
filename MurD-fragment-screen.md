@@ -63,7 +63,7 @@ This can be seen more clearly in the site view below.
 
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/378.html).
 
-A clearer view of the relative positions of the [Fragments and the ADP binding site](https://opensourceantibiotics.github.io/murligase/ligandsbound.html
+A clearer view of the relative positions of the [Fragments and the ADP binding site](https://opensourceantibiotics.github.io/murligase/ligandsbound.html).
 
 ### The fragments
 
