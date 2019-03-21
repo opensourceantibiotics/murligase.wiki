@@ -53,7 +53,7 @@ The activities of known inhibitors of  Escherichia coli MurD have been evaluated
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Leu416.png" alt="otherspecies" width="500"/>
 
-Two small molecule inhibitors of Streptococcus pneumonia MurF have been identified by NMR screening [DOI](https://doi.org/10.1110/ps.051604805)CHEMBL327236 and CHEMBL329363.
+Two small molecule inhibitors of Streptococcus pneumonia MurF have been identified by NMR screening [DOI](https://doi.org/10.1110/ps.051604805) CHEMBL327236 and CHEMBL329363.
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL329363.png" alt="CHEMBL329363" width="550"/>
 
