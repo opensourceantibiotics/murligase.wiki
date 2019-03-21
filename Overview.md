@@ -52,3 +52,7 @@ For many of these inhibitors the crystal structures have been [determined](http:
 The activities of known inhibitors of  Escherichia coli MurD have been evaluated against the MurD enzymes from Staphylococcus aureus, Streptococcus pneumoniae, Borrelia burgdorferi and Mycobacterium tuberculosis [DOI](https://doi.org/10.1016/j.bcp.2012.06.006). Many of the E. coli MurD inhibitors were less potent against the other four species. Examination of the sequences suggests that Leu416 in E. Coli but Phe or Trp in other species may be responsible for the differences in activity observed. 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Leu416.png" alt="otherspecies" width="500"/>
+
+Two small molecule inhibitors of Streptococcus pneumonia MurF have been identified by NMR screening [DOI](https://doi.org/10.1110/ps.051604805)and X-ray structures subsequently determined. CHEMBL327236 and 
+
+ 
