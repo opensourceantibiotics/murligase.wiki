@@ -57,7 +57,7 @@ Two small molecule inhibitors of Streptococcus pneumonia MurF have been identifi
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL329363.png" alt="CHEMBL329363" width="550"/>
 
-The X-ray structures were subsequently determined [2AM1](http://www.rcsb.org/structure/2AM1) and [2AM2](http://www.rcsb.org/structure/2AM2).
+The X-ray structures were subsequently determined [2AM1](http://www.rcsb.org/structure/2AM1) and [2AM2](http://www.rcsb.org/structure/2AM2).  The uridine–ribose binding site overlaps with the corresponding ligand binding site observed for these two compounds.
 
 
 
