@@ -10,3 +10,5 @@
 [[Current Status of Screening]]
 
 [[MurD fragment screen]]
+
+[[MurE fragment screen]]
