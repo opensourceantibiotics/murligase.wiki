@@ -13,7 +13,7 @@ There have been 3-4 other frag screens, but results are not known?
 
 MurE
 -----
-On Fragalysis?
+X-chem fragment screen,  multiple hits on [Fragalysis](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA), several different binding site identified.
 
 
 MurF
