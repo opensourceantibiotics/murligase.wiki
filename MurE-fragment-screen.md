@@ -15,8 +15,10 @@ This cluster contains 5 fragments, whilst there is some overlap they occupy seve
 
 ### Cluster 4 & 5
 
-Clusters 4 and 5 lie at the crystal interface between to monomers, each is the same single molecule.
+Clusters 4 and 5 lie at the crystal interface between to monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster4_5.png" alt="cluster4_5" width="200"/>
+<br>
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters4_5.png" alt="clusters4_5" width="600"/>
 
 
