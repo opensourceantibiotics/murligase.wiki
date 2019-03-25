@@ -1,1 +1,1 @@
-To be completed
+The fragment screen was run against apo MurE ligase from {what species?} Uniprot ???, the X-ray screen was carried out at Diamond and identified a number of hits shown described below.
