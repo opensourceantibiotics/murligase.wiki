@@ -9,9 +9,11 @@ This cluster contains 5 fragments, whilst there is some overlap they occupy seve
 
 ### Cluster 2
 
-
+This contains two fragments
 
 ### Cluster 3
+
+This contains two fragments, this is the same binding site as Cluster 2 but on the other monomeric unit.
 
 ### Cluster 4 & 5
 
@@ -37,15 +39,18 @@ This cluster contains four fragments,
 
 Cluster 8
 --------
+This contains only a single fragment
 
 Cluster 9
 --------
+This contains two fragments
 
 Cluster 10
 --------
+This contains only a single fragment
 
 Cluster 11
 --------
-
+This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
 Cluster 12
 --------
