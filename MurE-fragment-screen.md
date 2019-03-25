@@ -2,10 +2,9 @@ The fragment screen was run against apo MurE ligase from {what species?} Uniprot
 
 ### Cluster 1
 
-
 This cluster contains 5 fragments, whilst there is some overlap they occupy several different binding poses within the pocket.
 
-
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1.png" alt="Frag349" width="600"/>
 
 
 ### Cluster 2
