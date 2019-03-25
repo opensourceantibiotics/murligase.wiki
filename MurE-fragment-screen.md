@@ -14,7 +14,7 @@ This cluster contains 5 fragments, whilst there is some overlap they occupy seve
 ### Cluster 3
 
 ### Cluster 4
-
+Clusters 4 and 5 lie at the crystal interface between to monomers.
 
 ### Cluster 5
 
