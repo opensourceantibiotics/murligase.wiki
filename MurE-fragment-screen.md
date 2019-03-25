@@ -1,27 +1,27 @@
 The fragment screen was run against apo MurE ligase from {what species?} Uniprot ???, the X-ray screen was carried out at Diamond and identified a [number of hits](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA) described below. The fragments bind in 12 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
 
-Cluster 1
---------
-
-This cluster contains 4 fragments, whilst there is some overlap they occupy several different binding poses within the pocket.
+### Cluster 1
 
 
-Cluster 2
--------
+This cluster contains 5 fragments, whilst there is some overlap they occupy several different binding poses within the pocket.
 
 
-Cluster 3
-----------
-
-Cluster 4
---------
-
-Cluster 5
----------
 
 
-Cluster 6
---------
+### Cluster 2
+
+
+
+### Cluster 3
+
+### Cluster 4
+
+
+### Cluster 5
+
+
+### Cluster 6
+
 
 This contains only a single fragment, there are few specific interactions.
 
