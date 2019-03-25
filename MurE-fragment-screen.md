@@ -4,7 +4,7 @@ The fragment screen was run against apo MurE ligase from {what species?} Uniprot
 
 This cluster contains 5 fragments, whilst there is some overlap they occupy several different binding poses within the pocket.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1.png" alt="Frag349" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1.png" alt="Cluster1" width="600"/>
 
 
 ### Cluster 2
@@ -13,10 +13,12 @@ This cluster contains 5 fragments, whilst there is some overlap they occupy seve
 
 ### Cluster 3
 
-### Cluster 4
-Clusters 4 and 5 lie at the crystal interface between to monomers.
+### Cluster 4 & 5
 
-### Cluster 5
+Clusters 4 and 5 lie at the crystal interface between to monomers, each is the same single molecule.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters4_5.png" alt="clusters4_5" width="600"/>
+
 
 
 ### Cluster 6
@@ -24,7 +26,7 @@ Clusters 4 and 5 lie at the crystal interface between to monomers.
 
 This contains only a single fragment, there are few specific interactions.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/frag215_2interactions.png" alt="Frag349" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/frag215_2interactions.png" alt="Frag215" width="600"/>
 
 Cluster 7
 --------
