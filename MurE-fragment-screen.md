@@ -1,1 +1,1 @@
-The fragment screen was run against apo MurE ligase from {what species?} Uniprot ???, the X-ray screen was carried out at Diamond and identified a number of hits shown described below.
+The fragment screen was run against apo MurE ligase from {what species?} Uniprot ???, the X-ray screen was carried out at Diamond and identified a [number of hits](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA) described below.
