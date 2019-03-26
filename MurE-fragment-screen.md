@@ -30,6 +30,8 @@ The importance of this loop can be seen in the image below showing some of the k
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substrateinteractionswithloop.png" alt="substrate binding" width="600"/>
 
+Binding at this site is more likely to have an influence on enzyme inhibition.
+
 ### Cluster 3
 
 This contains two fragments, this is the same binding site as Cluster 2 but on the other monomer of the asymmetric unit.
