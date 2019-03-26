@@ -1,8 +1,10 @@
-The fragment screen was run against apo MurE ligase from Escherichia coli Uniprot P22188, the X-ray screen was carried out at Diamond and identified a [number of hits](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA) described below. The fragments bind in 12 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
+The fragment screen was run against apo MurE ligase from Escherichia coli Uniprot P22188, the X-ray screen was carried out at Diamond and identified a [number of hits](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA) described below.
 
 The crystal structure of MurE ligase from Escherichia coli has been published [PDB code 1E8C](https://www.rcsb.org/structure/1e8c) with the substrate uridine-5'-diphosphate-n-acetylmuramoyl-l-alanine-d-glutamate bound in the active site. The structure of MurE from M.tuberculosis with dipeptide (shown below in green) and ADP (shown below in purple)bound has also been published [PDB code 2XJA](https://www.rcsb.org/structure/2xja).
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substratebinding.png" alt="MurEsubstrate" width="600"/>
+
+The crystal structure contains two copies of the protein in the asymmetric unit. The fragments bind in 12 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
 
 ### Cluster 1
 
@@ -17,11 +19,11 @@ This contains two fragments
 
 ### Cluster 3
 
-This contains two fragments, this is the same binding site as Cluster 2 but on the other monomeric unit.
+This contains two fragments, this is the same binding site as Cluster 2 but on the other monomer of the asymmetric unit.
 
 ### Cluster 4 & 5
 
-Clusters 4 and 5 lie at the crystal interface between to monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
+Clusters 4 and 5 lie at the crystal interface between the monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster4_5.png" alt="cluster4_5" width="200"/>
 <br>
