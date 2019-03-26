@@ -12,6 +12,9 @@ This cluster contains 5 fragments, whilst there is some overlap they occupy seve
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1.png" alt="Cluster1" width="600"/>
 
+However this pocket is remote from the substrate binding sites. As can be seen in the overlay below, the substrate is shown in green and all the fragments in purple. It would be important to demonstrate that binding at this site inhibits the enzyme.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster1overlaid.png" alt="cluster1overlaid" width="600"/>
 
 ### Cluster 2
 
