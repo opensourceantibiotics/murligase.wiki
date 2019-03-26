@@ -28,7 +28,7 @@ Looking at the binding site for the cluster 2 fragments in more detail and compa
 
 The importance of this loop can be seen in the image below showing some of the key interactions between substrate and protein. The dark green loop contains 3 residues (Asn156, Thr157, Thr158) which contribute to substrate binding.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substratebinding.png" alt="substrate binding" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substrateinteractionswithloop.png" alt="substrate binding" width="600"/>
 
 ### Cluster 3
 
