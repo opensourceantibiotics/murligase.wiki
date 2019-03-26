@@ -18,7 +18,15 @@ However this pocket is remote from the substrate binding sites. As can be seen i
 
 ### Cluster 2
 
-This contains two fragments
+This contains two similar fragments, and they bind at a point very close to the substrate binding site.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster2.png" alt="Cluster2" width="400"/>
+
+Looking at the binding site for the cluster 2 fragments in more detail and comparing it with the protein with substrate bound gives a better insight into an important detail. The fragments are shown in purple and the substrate in green in the image below.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster2missingloop.png" alt="MissingLoop" width="600"/>
+
+
 
 ### Cluster 3
 
