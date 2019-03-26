@@ -60,6 +60,10 @@ This cluster contains four fragments,
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster7.png" alt="Cluster7" width="400"/>
 
+This pocket is remote from the substrate binding sites. As can be seen in the overlay below, the substrate is shown in green, and ADP in blue, and all the fragments in purple. It would be important to demonstrate that binding at this site inhibits the enzyme.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster7overlaid.png" alt="Cluster7 overlaid" width="600"/>
+
 ### Cluster 8
 
 This contains only a single fragment
