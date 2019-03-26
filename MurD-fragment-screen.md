@@ -8,7 +8,9 @@ In contrast to the [known inhibitors](https://github.com/opensourceantibiotics/m
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MURDfrags_substrates.png" alt="MURDfrags" width="600"/>
 
-It needs to born in mind that since the fragments are binding to a pocket adjacent to the substrate binding site they may not act as inhibitors. The binding may have no functional significance. However it may be possible to build on the fragments towards the substrate binding site.
+It needs to born in mind that since the fragments are binding to a pocket adjacent to the substrate binding site they may not act as inhibitors. The binding may have no functional significance. However it may be possible to build on the fragments towards the substrate binding site. In trustingly this loop has been suggested as a potential site for allosteric modulators. [DOI](https://dx.doi.org/10.1371%2Fjournal.pone.0152075)
+
+>A region which could potentially be targeted by allosteric inhibitors is the hinge loop, which is involved in the C-terminal domain rotation. Thr294, Thr295, His301, Arg302 and Glu304 could be specifically targeted for potential polar interactions with inhibitors due to the presence of several lone electron pairs in their side chains. Structure-based designed allosteric inhibitors with affinity towards this loop could either prevent the binding of substrates or freeze the enzyme in the conformation where domain rotation and consequently catalytic activity are prevented.
 
 ### Fragment 349
 
