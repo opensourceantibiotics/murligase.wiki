@@ -58,6 +58,8 @@ This contains only a single fragment, there are few specific interactions.
 
 This cluster contains four fragments, 
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster7.png" alt="Cluster7" width="400"/>
+
 ### Cluster 8
 
 This contains only a single fragment
