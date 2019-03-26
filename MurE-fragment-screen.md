@@ -22,11 +22,13 @@ This contains two similar fragments, and they bind at a point very close to the 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster2.png" alt="Cluster2" width="400"/>
 
-Looking at the binding site for the cluster 2 fragments in more detail and comparing it with the protein with substrate bound gives a better insight into an important detail. The fragments are shown in purple and the substrate in green in the image below.
+Looking at the binding site for the cluster 2 fragments in more detail and comparing it with the protein with substrate bound gives a better insight into an important detail. The fragments are shown in purple and the substrate in light green in the image below. In the crystal structure of the fragment bound to the protein a loop is missing, this usually suggests that it is disordered. The two ends of the missing loop are highlighted by the orange arrows. The corresponding loop in the protein with substrate bound is shown in dark green, as can be seen this loop passes through the region occupied by the fragments.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster2missingloop.png" alt="MissingLoop" width="600"/>
 
+The importance of this loop can be seen in the image below showing some of the key interactions between substrate and protein. The dark green loop contains 3 residues (Asn156, Thr157, Thr158) which contribute to substrate binding.
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substratebinding.png" alt="substrate binding" width="600"/>
 
 ### Cluster 3
 
