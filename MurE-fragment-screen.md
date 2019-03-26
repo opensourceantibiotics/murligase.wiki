@@ -36,25 +36,25 @@ This contains only a single fragment, there are few specific interactions.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/frag215_2interactions.png" alt="Frag215" width="600"/>
 
-Cluster 7
---------
+### Cluster 7
+
 
 This cluster contains four fragments, 
 
-Cluster 8
---------
+### Cluster 8
+
 This contains only a single fragment
 
-Cluster 9
---------
+### Cluster 9
+
 This contains two fragments
 
-Cluster 10
---------
+### Cluster 10
+
 This contains only a single fragment
 
-Cluster 11
---------
+### Cluster 11
+
 This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
-Cluster 12
---------
+
+### Cluster 12
