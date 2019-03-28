@@ -66,7 +66,7 @@ This pocket is remote from the substrate binding sites. As can be seen in the ov
 
 ### Cluster 8
 
-This contains only a single fragment
+This contains only a single fragment, this again is some distance from the active.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters8.png" alt="Cluster8" width="200"/>
 
