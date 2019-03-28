@@ -74,6 +74,8 @@ This contains only a single fragment, this again is some distance from the activ
 
 This contains two fragments
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster9.png" alt="Cluster9" width="400"/>
+
 ### Cluster 10
 
 This contains only a single fragment
