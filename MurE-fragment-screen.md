@@ -80,6 +80,8 @@ This contains two fragments
 
 This contains only a single fragment
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster10.png" alt="MurECluster10" width="200"/>
+
 ### Cluster 11
 
 This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
@@ -87,3 +89,5 @@ This contains only a single fragment, this is the same binding site as Cluster 1
 ### Cluster 12
 
 This contains only a single fragment
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster12.png" alt="MurECluster12" width="200"/>
