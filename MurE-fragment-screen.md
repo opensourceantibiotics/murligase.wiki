@@ -108,3 +108,7 @@ This contains only a single fragment, this is the same binding site as Cluster 1
 This contains only a single fragment
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster12.png" alt="MurECluster12" width="200"/>
+
+However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster12site.png" alt="Cluster12 site" width="600"/>
