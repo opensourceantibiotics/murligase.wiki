@@ -96,6 +96,9 @@ This fragment is binding close to the ADP site.The substrate is shown in green, 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster10site.png" alt="Cluster10 site" width="600"/>
 
+The pyrimidine ring sits between Phe307 and Asn118 with one of the pyrimidine nitrogens hydrogen bonding to Lys367. The secondary alcohol makes hydrogen bonds to Ser310 and Asn311.
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurE0206_1bindingInteractions.png" alt="MurE0206_1bindingInteractions" width="600"/>
+
 ### Cluster 11
 
 This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
