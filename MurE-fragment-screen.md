@@ -91,6 +91,11 @@ This contains only a single fragment
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster10.png" alt="MurECluster10" width="200"/>
 
+
+This fragment is binding close to the ADP site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster10site.png" alt="Cluster10 site" width="600"/>
+
 ### Cluster 11
 
 This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
