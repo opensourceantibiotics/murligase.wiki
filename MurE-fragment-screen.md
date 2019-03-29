@@ -53,6 +53,10 @@ This contains only a single fragment, there are few specific interactions.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/frag215_2interactions.png" alt="Frag215" width="600"/>
 
+However this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster6site.png" alt="Cluster6 site" width="600"/>
+
 ### Cluster 7
 
 
