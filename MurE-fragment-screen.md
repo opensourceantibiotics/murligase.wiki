@@ -66,9 +66,13 @@ This pocket is remote from the substrate binding sites. As can be seen in the ov
 
 ### Cluster 8
 
-This contains only a single fragment, this again is some distance from the active.
+This contains only a single fragment.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters8.png" alt="Cluster8" width="200"/>
+
+However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster8site.png" alt="Cluster8 site" width="600"/>
 
 ### Cluster 9
 
