@@ -80,6 +80,11 @@ This contains two fragments
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster9.png" alt="Cluster9" width="400"/>
 
+However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster9site.png" alt="Cluster9 site" width="600"/>
+
+
 ### Cluster 10
 
 This contains only a single fragment
