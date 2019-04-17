@@ -18,4 +18,4 @@ X-chem fragment screen,  multiple hits on [Fragalysis](https://fragalysis.diamon
 
 MurF
 ------
-No hits reported. But has been done by LifeArc in the last year (NMR Leicester? Not Xchem?). Dom Bellini can make them available, or not?
+No hits reported. But has been done by LifeArc in the last year (NMR Leicester? Not Xchem?).
