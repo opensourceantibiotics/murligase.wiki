@@ -104,7 +104,7 @@ The pyrimidine ring sits between Phe307 and Asn118 with one of the pyrimidine ni
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurE0206_1bindingInteractions.png" alt="MurE0206_1bindingInteractions" width="600"/>
 
-You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/MurE/MURE206.html).
+You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/MurE/MURE0206.html).
 
 
 ### Cluster 11
