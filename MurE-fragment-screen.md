@@ -6,7 +6,7 @@ The crystal structure of MurE ligase from Escherichia coli has been published [P
 
 The crystal structure contains two copies of the protein in the asymmetric unit. The fragments bind in 12 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
 
-The Fragment numbers refer to the unique crystal number assigned at Diamond. [https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD)
+The Fragment numbers refer to the unique crystal number assigned at Diamond. [https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA)
 
 ### Cluster 1
 
