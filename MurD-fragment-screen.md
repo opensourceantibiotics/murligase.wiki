@@ -15,9 +15,11 @@ It needs to born in mind that since the fragments are binding to a pocket adjace
 
 >A region which could potentially be targeted by allosteric inhibitors is the hinge loop, which is involved in the C-terminal domain rotation. Thr294, Thr295, His301, Arg302 and Glu304 could be specifically targeted for potential polar interactions with inhibitors due to the presence of several lone electron pairs in their side chains. Structure-based designed allosteric inhibitors with affinity towards this loop could either prevent the binding of substrates or freeze the enzyme in the conformation where domain rotation and consequently catalytic activity are prevented.
 
-### Fragment 349
+The Fragment numbers refer to the unique crystal number assigned at Diamond. [https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD)
 
-Fragment 349 makes few binding interactions, the atoms with blue highlighting are solvent exposed with the protonated piperazine nitrogen hydrogen bonding to water.  Ile147 sits over the aromatic ring and the nitrile points towards Lys330.
+### Fragment MURD-x0349
+
+Fragment MURD-x0349 makes few binding interactions, the atoms with blue highlighting are solvent exposed with the protonated piperazine nitrogen hydrogen bonding to water.  Ile147 sits over the aromatic ring and the nitrile points towards Lys330.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag349interactions.png" alt="Frag349" width="600"/>
 
@@ -27,9 +29,9 @@ This can be seen more clearly in the site view below.
 
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/349.html).
 
-### Fragment 373
+### Fragment MURD-x0373
 
-Fragment 373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 with much of the piperazine solvent exposed. The phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311.
+Fragment MURD-x0373 makes several important interactions. In this case the protonated piperazine nitrogen interacts with Glu132 with much of the piperazine solvent exposed. The phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311.
 
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag373interactions.png" alt="Frag373" width="600"/>
@@ -41,9 +43,9 @@ This can be seen more clearly in the site view below.
 
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/373.html).
 
-### Fragment 374
+### Fragment MURD-x0374
 
-Fragment 374 binds in a similar fashion to fragment 373. In this case one of the hydroxyls interacts with Glu132 and the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311. The other hydroxyl and one of the urea NH form hydrogen bonds to waters 337 and 341. There is also a second fragment molecule bound to the surface remote from the site the other fragments bind.
+Fragment MURD-x0374 binds in a similar fashion to fragment 373. In this case one of the hydroxyls interacts with Glu132 and the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The urea carbonyl forms a hydrogen bond with the backbone NH of Lys311. The other hydroxyl and one of the urea NH form hydrogen bonds to waters 337 and 341. There is also a second fragment molecule bound to the surface remote from the site the other fragments bind.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag374interactions.png" alt="Frag374" width="600"/>
 
@@ -55,9 +57,9 @@ This can be seen more clearly in the site view below.
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/374.html).
 
 
-### Fragment 378
+### Fragment MURD-x0378
 
-Fragment 378 binds in a similar fashion the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The amide carbonyl forms a hydrogen bond with the backbone NH of Lys311.
+Fragment MURD-x0378 binds in a similar fashion the phenyl ring is sandwiched between Ile147 and a methylene of Lys311. The amide carbonyl forms a hydrogen bond with the backbone NH of Lys311.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/frag378interactions.png" alt="Frag378" width="600"/>
 
