@@ -4,23 +4,37 @@ The crystal structure of MurE ligase from Escherichia coli has been published [P
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substratebinding.png" alt="MurEsubstrate" width="600"/>
 
-# Updated with additional crystal structures
+##  Updated with additional crystal structures
 
 The crystal structure contains two copies of the protein in the asymmetric unit. The fragments bind in 17 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
 
 The Fragment numbers refer to the unique crystal number assigned at Diamond. [https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA)
 
-### Cluster 1
+### Clusters 1 to 4
 
-This cluster contains 5 fragments, whilst there is some overlap they occupy several different binding poses within the pocket.
+MUREECA-x0062_1<br>
+MUREECA-x0062_2<br>
+MUREECA-x0062_3<br>
+MUREECA-x0062_4<br>
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1.png" alt="Cluster1" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1_4.png" alt="Cluster1" width="300"/>
 
-However this pocket is remote from the substrate binding sites. As can be seen in the overlay below, the substrate is shown in green and all the fragments in purple. It would be important to demonstrate that binding at this site inhibits the enzyme.
+The same fragment is binding at different sites remote from the active site.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster1overlaid.png" alt="cluster1overlaid" width="600"/>
+### Cluster 5
 
-### Cluster 2
+MUREECA-x0100_1 
+
+A single fragment binding at a position remote from the active site.
+
+
+
+
+
+### Cluster 6
+
+MUREECA-x0114_1<br>
+MUREECA-x0198_3<br>
 
 This contains two similar fragments, and they bind at a point very close to the substrate binding site.
 
@@ -36,13 +50,18 @@ The importance of this loop can be seen in the image below showing some of the k
 
 Binding at this site is more likely to have an influence on enzyme inhibition.
 
-### Cluster 3
+### Cluster 7 
+This contains two fragments, this is the same binding site as Cluster 6 but on the other monomer of the asymmetric unit.
 
-This contains two fragments, this is the same binding site as Cluster 2 but on the other monomer of the asymmetric unit.
 
-### Cluster 4 & 5
+### Cluster 8 9 & 10
 
-Clusters 4 and 5 lie at the crystal interface between the monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
+MUREECA-x0164_1<br>
+MUREECA-x0237_3<br>
+MUREECA-x0172_3<br>
+MUREECA-x0237_2
+
+Clusters 8 9 and 10 lie at the crystal interface between the monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster4_5.png" alt="cluster4_5" width="200"/>
 <br>
@@ -93,16 +112,19 @@ However again this site is remote from the active site.The substrate is shown in
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster9site.png" alt="Cluster9 site" width="600"/>
 
 
-### Cluster 10
+### Cluster 15
 
-This contains only a single fragment
+MUREECA-x0206_1<br>
+MUREECA-x0209_1
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster10.png" alt="MurECluster10" width="200"/>
+This contains two fragments
+
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster15.png" alt="MurECluster15" width="200"/>
 
 
 This fragment is binding close to the ADP site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster10site.png" alt="Cluster10 site" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster15site.png" alt="Cluster15 site" width="600"/>
 
 The pyrimidine ring sits between Phe307 and Asn118 with one of the pyrimidine nitrogens hydrogen bonding to Lys367. The secondary alcohol makes hydrogen bonds to Ser310 and Asn311.
 
