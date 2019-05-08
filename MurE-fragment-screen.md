@@ -99,7 +99,7 @@ This contains two fragments
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster15.png" alt="MurECluster15" width="400"/>
 
 
-This fragment is binding close to the ADP site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
+These fragments occupy the ADP site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster15site.png" alt="Cluster15 site" width="600"/>
 
