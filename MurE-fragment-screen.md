@@ -76,6 +76,8 @@ MUREECA-x0175_1
 ### Cluster 12
 MUREECA-x0197_1
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster12.png" alt="Cluster12" width="200"/>
+
 ### Clusters 13 and 14
 
 This contains two fragments
