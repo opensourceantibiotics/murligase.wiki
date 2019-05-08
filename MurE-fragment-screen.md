@@ -54,7 +54,7 @@ Binding at this site is more likely to have an influence on enzyme inhibition.
 This contains two fragments, this is the same binding site as Cluster 6 but on the other monomer of the asymmetric unit.
 
 
-### Cluster 8 9 & 10
+### Cluster 8, 9 & 10
 
 MUREECA-x0164_1<br>
 MUREECA-x0237_3<br>
@@ -101,7 +101,7 @@ However again this site is remote from the active site.The substrate is shown in
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster8site.png" alt="Cluster8 site" width="600"/>
 
-### Cluster 9
+### Clusters 13 and 14
 
 This contains two fragments
 
