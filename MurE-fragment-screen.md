@@ -67,7 +67,11 @@ Clusters 8 9 and 10 lie at the crystal interface between the monomers, each is t
 <br>
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters4_5.png" alt="clusters4_5" width="600"/>
 
+### Cluster 11
+MUREECA-x0175_1
 
+### Cluster 12
+MUREECA-x0197_1
 
 ### Clusters 13 and 14
 
@@ -101,11 +105,16 @@ The pyrimidine ring sits between Phe307 and Asn118 with one of the pyrimidine ni
 You can view and rotate the [3D structure of the enzyme with fragment bound here](https://opensourceantibiotics.github.io/murligase/MurE/MURE0206.html).
 
 
-### Cluster 11
+### Cluster 16
 
-This contains only a single fragment, this is the same binding site as Cluster 10 but on the other monomeric unit.
+MUREECA-x0206_2
 
-### Cluster 12
+This contains only a single fragment.
+
+
+### Cluster 17
+
+MUREECA-x0215_2
 
 This contains only a single fragment
 
@@ -114,3 +123,4 @@ This contains only a single fragment
 However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster12site.png" alt="Cluster12 site" width="600"/>
+
