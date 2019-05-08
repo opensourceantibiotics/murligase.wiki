@@ -17,7 +17,7 @@ MUREECA-x0062_2<br>
 MUREECA-x0062_3<br>
 MUREECA-x0062_4<br>
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1_4.png" alt="Cluster1" width="300"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster1_4.png" alt="Cluster1" width="200"/>
 
 The same fragment is binding at different sites remote from the active site.
 
@@ -27,6 +27,7 @@ MUREECA-x0100_1
 
 A single fragment binding at a position remote from the active site.
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster5.png" alt="Cluster5" width="200"/>
 
 
 
@@ -123,4 +124,3 @@ This contains only a single fragment
 However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster17site.png" alt="Cluster17 site" width="600"/>
-
