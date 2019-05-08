@@ -119,7 +119,7 @@ MUREECA-x0209_1
 
 This contains two fragments
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster15.png" alt="MurECluster15" width="200"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster15.png" alt="MurECluster15" width="400"/>
 
 
 This fragment is binding close to the ADP site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
