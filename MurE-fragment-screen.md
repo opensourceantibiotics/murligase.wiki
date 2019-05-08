@@ -69,38 +69,6 @@ Clusters 8 9 and 10 lie at the crystal interface between the monomers, each is t
 
 
 
-### Cluster 6
-
-
-This contains only a single fragment, there are few specific interactions.
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/frag215_2interactions.png" alt="Frag215" width="600"/>
-
-However this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster6site.png" alt="Cluster6 site" width="600"/>
-
-### Cluster 7
-
-
-This cluster contains four fragments, 
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster7.png" alt="Cluster7" width="400"/>
-
-This pocket is remote from the substrate binding sites. As can be seen in the overlay below, the substrate is shown in green, and ADP in blue, and all the fragments in purple. It would be important to demonstrate that binding at this site inhibits the enzyme.
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/cluster7overlaid.png" alt="Cluster7 overlaid" width="600"/>
-
-### Cluster 8
-
-This contains only a single fragment.
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/clusters8.png" alt="Cluster8" width="200"/>
-
-However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
-
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster8site.png" alt="Cluster8 site" width="600"/>
-
 ### Clusters 13 and 14
 
 This contains two fragments
