@@ -3,8 +3,8 @@ The fragment screen was run against apo MurE ligase from Escherichia coli Unipro
 The crystal structure of MurE ligase from Escherichia coli has been published [PDB code 1E8C](https://www.rcsb.org/structure/1e8c) with the substrate uridine-5'-diphosphate-n-acetylmuramoyl-l-alanine-d-glutamate bound in the active site. The structure of MurE from M.tuberculosis with dipeptide (shown below in green) and ADP (shown below in purple)bound has also been published [PDB code 2XJA](https://www.rcsb.org/structure/2xja).
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/substratebinding.png" alt="MurEsubstrate" width="600"/>
-
-The crystal structure contains two copies of the protein in the asymmetric unit. The fragments bind in 12 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
+# Updated with additional crystal structures
+The crystal structure contains two copies of the protein in the asymmetric unit. The fragments bind in 17 different positions on the protein, in some cases there is only a single fragment bound at a position, in other cases there are clusters of fragments binding in a similar region.
 
 The Fragment numbers refer to the unique crystal number assigned at Diamond. [https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA)
 
