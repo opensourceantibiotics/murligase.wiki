@@ -61,7 +61,7 @@ MUREECA-x0237_3<br>
 MUREECA-x0172_3<br>
 MUREECA-x0237_2
 
-Clusters 8 9 and 10 lie at the crystal interface between the monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
+Clusters 8, 9 and 10 lie at the crystal interface between the monomers, each is the same single molecule. This is probably an artefact of the crystal packing.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster4_5.png" alt="cluster4_5" width="200"/>
 <br>
