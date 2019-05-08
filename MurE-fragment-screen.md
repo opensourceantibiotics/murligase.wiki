@@ -118,9 +118,9 @@ MUREECA-x0215_2
 
 This contains only a single fragment
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster12.png" alt="MurECluster12" width="200"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster17.png" alt="MurECluster17" width="200"/>
 
 However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
-<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster12site.png" alt="Cluster12 site" width="600"/>
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster17site.png" alt="Cluster17 site" width="600"/>
 
