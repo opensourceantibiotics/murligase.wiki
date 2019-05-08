@@ -71,6 +71,8 @@ Clusters 8, 9 and 10 lie at the crystal interface between the monomers, each is 
 ### Cluster 11
 MUREECA-x0175_1
 
+<img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/MurEcluster11.png" alt="Cluster11" width="200"/>
+
 ### Cluster 12
 MUREECA-x0197_1
 
