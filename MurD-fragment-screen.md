@@ -74,4 +74,6 @@ A clearer view of the relative positions of the [Fragments and the ADP binding s
 
 ### The fragments
 
+You can now view the fragments using [NGL viewer here](https://opensourceantibiotics.github.io/murligase/ngl/examples/MurDwebapp.html?script=interactive/MurD_ligand-viewer)
+
 You can see just the [fragments superimposed here](https://opensourceantibiotics.github.io/murligase/LigandsOnlyvideo.html).
