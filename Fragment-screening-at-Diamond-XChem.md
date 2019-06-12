@@ -3,3 +3,5 @@ There are full details of the FragmentScreening-XChem project on the [website](h
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/testpng.png" alt="MURDfrags" width="800"/>
 
 Whilst molecular weight, LogP and HBA/D are in the expected range it is perhaps worth noting that there are few fragments predicted to be ionised (acid/base) at physiological pH.
+
+If you want to check which fragments are in the fragment screening deck you can [do so here](https://opensourceantibiotics.github.io/murligase/TableSearch2.html).
