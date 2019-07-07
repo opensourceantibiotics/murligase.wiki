@@ -6,6 +6,8 @@
 
 ### [[Biological Assays]]
 
+### [[CompChem Tools]]
+
 ### Screening Activities
 [[Current Status of Screening]]
 
