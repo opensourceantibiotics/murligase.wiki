@@ -130,3 +130,7 @@ This contains only a single fragment
 However again this site is remote from the active site.The substrate is shown in green, and ADP in blue, and the fragment in purple.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurE/Cluster17site.png" alt="Cluster17 site" width="600"/>
+
+### The fragments
+
+You can now view the Cluster 6 and Cluster 15 fragments using [NGL viewer here](https://opensourceantibiotics.github.io/murligase/ngl/examples/MurDwebapp.html?script=interactive/MurE_ligand-viewer)
