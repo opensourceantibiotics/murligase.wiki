@@ -24,9 +24,9 @@ Novel Pyrazolopyrimidine based inhibitors of Pseudomonas aeruginosa MurC  have b
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL3355659.png" alt="CHEMBL3355659" width="200"/>
 
-Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants.
+Radio-labeled precursor incorporation showed these compounds selectively inhibited peptidoglycan biosynthesis, and genetic studies confirmed the target of pyrazolopyrimidines to be MurC. CHEMBL3355659 was a potent enzyme inhibitor IC50 0.001 uM, but showed poor against wild-type bacteria. However it showed appreciable antibacterial activity against efflux-deficient mutants, strongly suggesting the low antibacterial potency arose from an efflux problem (also examined in a separate publication [DOI](http://dx.doi.org/10.1128/AAC.02890-14)).
 
-A series of phosphorylated hydroxyethylamines have been evaluated for inhibitory activity against Mur ligases. The most potent inhibitor [CHEMBL473552](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL473552)had an IC50 of 6 μM on MurE.
+A series of phosphorylated hydroxyethylamines have been evaluated for inhibitory activity against Mur ligases. The most potent inhibitor [CHEMBL473552](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL473552) had an IC50 of 6 μM on MurE.
 
 <img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL473552.png" alt="CHEMBL473552" width="250"/>
 
