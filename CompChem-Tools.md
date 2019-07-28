@@ -15,6 +15,7 @@ Then in a terminal window type
 	conda install scikit-learn
 	conda install pandas
 	conda install matplotlib
+	conda install seaborn
 
 
 ## A Jupyter Notebook to aid Docking to MurD protein
