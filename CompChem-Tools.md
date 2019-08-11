@@ -4,7 +4,7 @@ Whilst there are number of Open Source computational toolkits and command-line t
 
 To use these notebooks you will need to have Jupyter and a number of Python libraries installed. The easiest way to do this is to use Anaconda. Anaconda is a modern package manager and seems to be becoming the preferred source of scientific software. 
 
-Everyone is welcome to contribute Jupyter notebooks, I'd certainly reccomend reading "Ten simple rules for writing and sharing computational analyses in Jupyter Notebook" [DOI](https://doi.org/10.1371/journal.pcbi.1007007) which gives some great tips.
+Everyone is welcome to contribute Jupyter notebooks, I'd certainly reccommend reading "Ten simple rules for writing and sharing computational analyses in Jupyter Notebook" [DOI](https://doi.org/10.1371/journal.pcbi.1007007) which gives some great tips.
 > Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.
 
 Install Conda using the instructions here [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
