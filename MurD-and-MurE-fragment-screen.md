@@ -20,6 +20,5 @@ A virtual screen of 40,000 compounds from an Enamine kinase inhibitor library wa
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/MurD_E/WikiFiles/Fragment 1.png" alt="Fragment 1" width="250"/> <img src="https://github.com/opensourceantibiotics/murligase/blob/MurD_E/WikiFiles/Fragment 2.png" alt="Fragment 2" width="250"/> <img src="https://github.com/opensourceantibiotics/murligase/blob/MurD_E/WikiFiles/Fragment 3.png" alt="Fragment 3" width="250"/>
 
-The compounds were screened against MurE and no hits were obtained from those successfully screened.
-docs/MurE/MurE_Xchem screen results.csv
+The compounds were screened against MurE and no hits were obtained from those successfully screened. The summary of the compounds screened can be found in docs/MurE/MurE_Xchem screen results.csv
 
