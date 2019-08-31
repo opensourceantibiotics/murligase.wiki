@@ -17,7 +17,7 @@
 
 [[MurE fragment screen]]
 
-[[MurD and MurE fragment screen]]
+[[MurD and MurE ADP pocket fragment screen]]
 
 ### Chemistry
 [[Open Source Antibiotics Molecules]]
