@@ -1,4 +1,4 @@
-The initial primary assay is an X-ray screen run against apo MurD ligase from Streptococcus agalactiae Uniprot Q8E186 and against MurE ligase form Escherichia coli K-12 MG1655. This will be carried out at Diamond.
+The initial primary assay is an X-ray screen run against apo MurD ligase from Streptococcus agalactiae Uniprot Q8E186 and against MurE ligase form Escherichia coli K-12 MG1655. This will be carried out at Diamond light source.
 
 **X-ray screen:**
 
