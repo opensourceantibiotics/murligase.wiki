@@ -1,2 +1,5 @@
-The initial primary assay is an X-ray screen run against apo MurD ligase from Streptococcus agalactiae Uniprot Q8E186, this will be carried out at Diamond.
+The initial primary assay is an X-ray screen run against apo MurD ligase from Streptococcus agalactiae Uniprot Q8E186 and against MurE ligase form Escherichia coli K-12 MG1655. This will be carried out at Diamond.
 
+**X-ray screen:**
+
+For the Xchem experiment we require 4-5 ul of compound at 100mM in DMSO in the 384 ldv plate or 1536 ldv plate (https://www.labcyte.com/products/consumables/echo-qualified-source-plates). One copy of each compound is enough. In theory we can prepare up to 400 crystals per day at the DLS XChem facility; the exact number being dependent on the amount of beamtime available. The logistics including driving from Oxford to Diamond and back, preparing the experiment etc takes up quite a bit of time, so in the end, if we soak and mount 50 crystals or 200, it is always a days work. All data analysis are done with XCE (http://tkrojer.github.io/XChemExplorer/) and PanDDA (https://pandda.bitbucket.io/strategies.html).
