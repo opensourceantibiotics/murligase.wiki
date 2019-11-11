@@ -7,6 +7,10 @@ To use these notebooks you will need to have Jupyter and a number of Python libr
 Everyone is welcome to contribute Jupyter notebooks, I'd certainly recommend reading "Ten simple rules for writing and sharing computational analyses in Jupyter Notebook" [DOI](https://doi.org/10.1371/journal.pcbi.1007007) which gives some great tips.
 > Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.
 
+To run these tools you will need a little familiarity with using the command-line interface. On a Mac this is found in the Utilities folder in the Applications folder
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/terminal.png)
+
 Install Conda using the instructions here [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
 
 Then in a terminal window type
@@ -19,6 +23,45 @@ Then in a terminal window type
 	conda install pandas
 	conda install matplotlib
 	conda install seaborn
+
+You should now have all the components installed to run Jupyter notebook. To run a notebook you need to use the Terminal to navigate to the folder containing the notebook, use the unix command [cd](https://en.wikipedia.org/wiki/Cd_(command)) (change directory) followed by the path to the folder.
+
+	cd /Users/username/Projects/OpenSourceAntibiotics/UsingSmina
+
+If you then type [ls](https://en.wikipedia.org/wiki/Ls) (List) you should a listing of all files within the folder.
+
+	ls
+	373ligand_only.pdb			protein_minus_ligand.pdb
+	ConformationGenerationDocking.ipynb	protein_plus_373ligand.pdb
+	asinexSelection.sdf
+
+To start the Jupyter kernel in the Terminal type
+
+	Jupyter notebook
+
+You should see the jupyter server start up in the Terminal and your web browser open showing the list of files in the folder. 
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/jupyter.png)
+
+Now click on the link ConformationGenerationDocking.ipynb
+
+This will open the notebook
+
+### Installing smina
+
+SMINA (https://sourceforge.net/projects/smina/) is a command-line application for docking. Instructions for installation are on the website. By default it will be installed in 
+
+	/usr/local/bin/smina.osx
+
+After you have installed smina you need to give it permission to execute using the Terminal command
+
+	chmod +x /usr/local/bin/smina.osx
+
+You can then check it is all working by typing in the Terminal
+
+	/usr/local/bin/smina.osx --H
+
+and you should see the Smina help.
 
 
 ## A Jupyter Notebook to aid Docking to MurD protein
