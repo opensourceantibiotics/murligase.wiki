@@ -45,7 +45,7 @@ You should see the jupyter server start up in the Terminal and your web browser 
 
 Now click on the link ConformationGenerationDocking.ipynb
 
-This will open the notebook
+This will open the notebook, you should now be able to step through the cells in the notebook by clicking the run arrow in the notebook menu bar.
 
 ### Installing smina
 
