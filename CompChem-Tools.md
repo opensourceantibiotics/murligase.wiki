@@ -7,7 +7,7 @@ To use these notebooks you will need to have Jupyter and a number of Python libr
 Everyone is welcome to contribute Jupyter notebooks, I'd certainly recommend reading "Ten simple rules for writing and sharing computational analyses in Jupyter Notebook" [DOI](https://doi.org/10.1371/journal.pcbi.1007007) which gives some great tips.
 > Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.
 
-To run these tools you will need a little familiarity with using the command-line interface. On a Mac this is found in the Utilities folder in the Applications folder
+To run these tools you will need a little familiarity with using the command-line interface. On a Mac this is the Terminal app found in the Utilities folder in the Applications folder
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/terminal.png)
 
