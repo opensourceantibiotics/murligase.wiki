@@ -47,6 +47,8 @@ Now click on the link ConformationGenerationDocking.ipynb
 
 This will open the notebook, you should now be able to step through the cells in the notebook by clicking the run arrow in the notebook menu bar.
 
+![notebook](https://opensourceantibiotics.github.io/murligase/CompChemTools/notebook.png)
+
 ### Installing smina
 
 SMINA (https://sourceforge.net/projects/smina/) is a command-line application for docking. Instructions for installation are on the website. By default it will be installed in 
