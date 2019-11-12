@@ -59,7 +59,7 @@ After you have installed smina you need to give it permission to execute using t
 
 You can then check it is all working by typing in the Terminal
 
-	/usr/local/bin/smina.osx --H
+	/usr/local/bin/smina.osx --help
 
 and you should see the Smina help.
 
