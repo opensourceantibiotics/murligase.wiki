@@ -82,6 +82,22 @@ py3Dmol allows display of 3D structures in the Jupyter notebook, openbabel is a 
 
 The notebook uses the result of the Docking/Scoring notebook (Alldata.sdf.gz) as input and the protein that was used for the docking (protein_minus_ligand.pdb). As it is written it assumes these two files are in the same folder as the notebook.
 
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/DockingSelection.png)
+
+A key feature of this notebook is the use of Pymol as the external molecule viewer, we need to start it in manner that will allow remote commands. In the Terminal type
+
+`pymol -R`
+
+The start up text should include
+
+`xml-rpc server running on host localhost, port 9123`
+
+We can now send commands to Pymol using this port.
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/PymolStart.png)
+
+
+
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.html) and you can [download the notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.ipynb.zip).
