@@ -69,6 +69,19 @@ and you should see the Smina help.
 ## A Jupyter Notebook to aid Docking to MurD protein
 This notebook implements a typical protocol for docking ligands to a target protein. It uses RDKit (http://www.rdkit.org) to generate a number of reasonable conformations for each ligand and then uses SMINA (https://sourceforge.net/projects/smina/) to do the docking. Two methods of docking are implemented, the first docks into a rigid receptor, the second sets the protein side-chains around the active site to be flexible. Bear in mind flexible docking will be much, much slower. In the optional final step the resulting docked poses are rescored using a random forest model described in this publication [DOI](https://doi.org/10.1038/srep46710). You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ConformationGenerationDocking.html) and you can download a folder containing the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/UsingSmina.zip).
 
+## A Jupyter Notebook to select and visualise molecules from the docking notebook (experimental).
+Having run the docking experiment the next task is to select molecules for purchase/testing, while you could simply select the top 10% scoring structures it is always worth having a look at the docked structures to see if any have bad conformations or contain reactive functional groups. This notebook aims to help with the sorting and selecting.
+
+To do this we need a couple of other tools these can be installed by typing the following commands into the Terminal.
+
+	pip install py3Dmol
+	conda install openbabel
+	conda install -c schrodinger pymol
+
+py3Dmol allows display of 3D structures in the Jupyter notebook, openbabel is a cheminformatics library and pymol is a molecular viewer for both biomolecules and small molecules.
+
+The notebook uses the result of the Docking/Scoring notebook (Alldata.sdf.gz) as input and the protein that was used for the docking (protein_minus_ligand.pdb). As it is written it assumes these two files are in the same folder as the notebook.
+
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.html) and you can [download the notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.ipynb.zip).
