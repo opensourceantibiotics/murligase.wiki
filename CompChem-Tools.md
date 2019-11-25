@@ -96,7 +96,11 @@ We can now send commands to Pymol using this port.
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/PymolStart.png)
 
-You can read more about the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ViewingDockingResultsTest.html) and download the notebook and input files here 
+You can read more about the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ViewingDockingResultsTest.html) and download the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/Visualisation.zip).
+
+Key section on sending commands to Pymol is shown below, the full [list of available command is here]( https://pymol.org/pymol-command-ref.html).
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/pymolCommands.png)
 
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
