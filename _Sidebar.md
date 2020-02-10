@@ -17,7 +17,7 @@
 
 [[Initial MurE fragment screen]]
 
-[[MurE non-binders]]
+[[MurE Non-binders]]
 
 [[MurE Follow-up: Round 1]]
 
