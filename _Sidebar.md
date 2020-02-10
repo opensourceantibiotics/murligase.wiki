@@ -15,7 +15,7 @@
 
 [[Initial MurD fragment screen]]
 
-[[Initial MurE fragment screen]]
+[[MurE fragment screen]]
 
 [[Initial MurE fragment screen]]
 
