@@ -1,0 +1,1 @@
+As discussed in Issue #16, no compounds sent as part of the follow-up on clusters 6 and 15 were shown to bind MurE.
