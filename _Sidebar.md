@@ -17,11 +17,11 @@
 
 [[Initial MurE fragment screen]]
 
-[[MurE Non-binders]]
-
 [[MurD and MurE fragment screen]]
 
 ### MurE Follow-up
+[[MurE Non-binders]]
+
 [[Round 1]]
 
 ### Chemistry
