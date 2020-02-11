@@ -4,7 +4,7 @@
 
 ### [[Target Validation]]
 
-### [[Biological Assays]]
+### [[Fragment Screening and Biological Assays]]
 
 ### [[CompChem Tools]]
 
