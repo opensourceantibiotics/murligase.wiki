@@ -34,7 +34,7 @@ Follow up fragments ([20 compounds ](https://github.com/opensourceantibiotics/mu
 2) Analysis of the binding pose of the pyrimidine portion of the molecule indicated that the 6-position methyl group was solvent-exposed, while the 2-position pointed into a pocket that could potentially be filled with larger substituents. To that end, a group of 2,4-disubstituted pyrimidines were synthesized.
 
 <p align="center">
-  <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/1st%20Round%20follow%20up%20fragments%20cluster%2015.png" align="center" height="900" width="800" 
+  <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/1st%20Round%20follow%20up%20fragments%20cluster%2015.png" align="center" height="800" width="700" 
 </p>
 
 However as with cluster 6, [none were found to bind to MurE](https://github.com/opensourceantibiotics/murligase/issues/16).  
