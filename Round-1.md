@@ -33,6 +33,10 @@ Follow up fragments ([20 compounds ](https://github.com/opensourceantibiotics/mu
 1) A variety of analogs of the aminocyclobutanol moiety were made in hopes of finding a replacement that would be more synthetically tractable. Several of these compounds retained the H-bond donor distal to the pyrimidine core, which was shown to participate in binding to the target. 
 2) Analysis of the binding pose of the pyrimidine portion of the molecule indicated that the 6-position methyl group was solvent-exposed, while the 2-position pointed into a pocket that could potentially be filled with larger substituents. To that end, a group of 2,4-disubstituted pyrimidines were synthesized.
 
+<p align="center">
+  <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/1st%20Round%20follow%20up%20fragments%20cluster%2015.png" align="center" height="1000" width="850" 
+</p>
+
 However as with cluster 6, [none were found to bind to MurE](https://github.com/opensourceantibiotics/murligase/issues/16).  
 
 A few synthetic intermediates and isolated side products were also included in the shipment. It is less surprising that these compounds did not bind given that the structures are quite dissimilar to the original hit.
