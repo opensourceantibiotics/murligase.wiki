@@ -10,6 +10,14 @@ The initial MurE fragment screen yielded **OSA_000005** and **OSA_000006** as [f
 
 Follow up fragments ([47 compounds](https://github.com/opensourceantibiotics/murligase/issues/3#issuecomment-560446616)) were synthesised and sent to Diamond for evaluation in December 2019. Although these compounds share many structural similarities to the initial fragment hits, [none were found to bind to MurE](https://github.com/opensourceantibiotics/murligase/issues/16). 
 
+**Rationale:**
+
+* The two fragments are synthetically simple hence we wanted to explore whether different aromatic tethers could be tolerated as fragments **OSA_000005** and **OSA_000006** both have the thiomorpholine 1,1-dioxide in common. 
+
+* Different amines moieties were also incorporated into the fragment analogues, some of which can form similar bonding interactions to thiomorpholine 1,1-dioxide. 
+
+* Different tethers were also investigated to try to maximise interactions to the target (amides, sulfonamides)
+
 ![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/1st%20Round%20follow%20up%20fragments%20cluster%206.png)
 
 ## Cluster 15
