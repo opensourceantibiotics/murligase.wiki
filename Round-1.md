@@ -1,1 +1,13 @@
-As discussed in Issue #16, no compounds sent as part of the follow-up on clusters 6 and 15 were shown to bind MurE.
+As discussed in Issue [#16](https://github.com/opensourceantibiotics/murligase/issues/16), no compounds sent as part of the follow-up on clusters 6 and 15 were shown to bind MurE.
+
+## Cluster 6
+
+The initial MurE fragment screen yielded **OSA_000005** and **OSA_000006** as [fragment hits](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurE-fragment-screen)
+
+<p align="center">
+  <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/Cluster%206%20Fragment%20Hits.png" align="center" height="100" width="350" 
+</p>
+
+[47](https://github.com/opensourceantibiotics/murligase/issues/3#issuecomment-560446616) Follow up fragments were synthesised and sent to Diamond for evaluation. Although these compounds share many structural similarities to the initial fragment hits, none were found to bind to MurE. 
+
+![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Round%201%20Screen%20-%20MurE/1st%20Round%20follow%20up%20fragments%20cluster%206.png)
