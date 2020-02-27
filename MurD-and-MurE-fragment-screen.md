@@ -22,4 +22,7 @@ A virtual screen of 40,000 compounds from an Enamine kinase inhibitor library wa
 
 **Fragment screening against MurE:**
 
+Number of compounds screened: ~660
+Number of compounds repeated: 202
+
 The compounds were screened against MurE and no hits were obtained from those successfully screened. The summary of the compounds screened can be found in 
