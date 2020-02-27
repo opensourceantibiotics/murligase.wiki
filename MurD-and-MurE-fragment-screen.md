@@ -22,9 +22,9 @@ A virtual screen of 40,000 compounds from an Enamine kinase inhibitor library wa
 
 **Fragment screening against MurE:**
 
-Number of compounds screened: ~660
-Number of compounds repeated: 202
-Number of compounds for which we have no data: 45
-Number of compounds which melted crystals in both repeats: 6
+* Number of compounds screened: ~662
+* Number of compounds repeated: 202
+* Number of compounds for which we have no data: 45
+* Number of compounds which melted crystals in both repeats: 6
 
 The compounds were screened against MurE and no hits were obtained from those successfully screened. The summary of the compounds screened can be found in https://github.com/opensourceantibiotics/murligase/blob/master/MurD%20and%20MurE%20fragments_Joe%20and%20Becca_summary%20of%20screening.xlsx
