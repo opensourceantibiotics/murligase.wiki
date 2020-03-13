@@ -19,10 +19,14 @@ Dana K., Fahima I., Mat T. (UCL)
 **2. Original MurE screen (Tobias/Lizbe)**
 * All fragment analogues could be seen on electron density maps (Resolution ~ 2Å).
 * Screening conditions:
-                Concentration               	~50 mM
-            	pH                              ~5.5
-            	Crystal form                   	Apo
-            	Additives                       PEG, iPrOH
+                
+Concentration               	~50 mM
+            	
+pH                              ~5.5
+            	
+Crystal form                   	Apo
+            	
+Additives                       PEG, iPrOH
 
 **3. Modeling (Joe/Chris S.)**
 * Not useful for ranking or scoring but can be useful for looking at ligand geometry or target hotspots
