@@ -24,6 +24,7 @@
 
 [[Round 1]]
 ### MurD Follow-up
+[Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD---Round-1)
 ### Chemistry
 [[Open Source Antibiotics Molecules]]
 
