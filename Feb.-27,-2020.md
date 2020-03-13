@@ -37,4 +37,4 @@ Dana K., Fahima I., Mat T. (UCL)
 * **ACTION ITEM**: DANA/FAHIMA send elaborated fragments and original hit compounds to CHRIS/BECCA for MurD screening
 
 **6. Closing**
-* * ACTION ITEM: Further discussion of long-term budget and project management with MAT/CHRIS/FRANK/ETC.
+* **ACTION ITEM**: Further discussion of long-term budget and project management with MAT/CHRIS/FRANK/ETC.
