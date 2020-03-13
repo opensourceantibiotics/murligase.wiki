@@ -3,9 +3,13 @@ _**Zoom meeting recording**_: https://ucl.zoom.us/rec/share/2cFcfpLNzU9IfZ2d6B7l
 _**Attendees**_
 
 Tobias K., Lizbe K., Frank v. D. (Diamond)
+
 Chris S. (Cambridge MedChem Consulting)
+
 Chris D. (Univ. of Warwick)
+
 Joe E. (Northeastern)
+
 Dana K., Fahima I., Mat T. (UCL)
 
 **1. Chemistry summary (Dana/Fahima)**
