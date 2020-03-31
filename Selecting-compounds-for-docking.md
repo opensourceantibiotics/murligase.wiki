@@ -16,6 +16,8 @@ In addition, there are tools that allow the user to enumerate large libraries of
 
 ### Using DataWarrior
 
-DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). This tutorial will give an example of a workflow that might be used to selecting molecules for a docking run. The example chosen is actually from the [Open Source Malaria](https://github.com/OpenSourceMalaria/Series3/wiki/Origins-of-OSM-Series-3) project were OSM-S-106 is a novel inhibitor of PfηCarbonic Anhydrase.
+DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). This tutorial will give an example of a workflow that might be used to selecting molecules for a docking run. The example chosen is actually from the [Open Source Malaria](https://github.com/OpenSourceMalaria/Series3/wiki/Origins-of-OSM-Series-3) project were OSM-S-106 is a novel inhibitor of PfηCarbonic Anhydrase, but the strategy would be applicable elsewhere.
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/OSM_S_106.png)
+
+Since carbonic anhydrase has a zinc atom in the active site it is reasonable to assume that the sulphonamide binds to the zinc as is found in [this example](http://www.rcsb.org/3d-view/6QUT?preset=ligandInteraction&sele=J8N).
