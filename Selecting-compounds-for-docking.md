@@ -1,0 +1,21 @@
+# Selecting compounds for Docking
+
+Whilst it is possible to get access to vast numbers of molecules simply plugging one of these vast libraries into docking engine is a huge waste of resources and time since many of the compounds maybe unattractive as a starting point (High Molecular Weight, extreme LogP, high TPSA, presence of reactive, or assay interfering groups).
+
+ In addition, since the docking tools often only give a 10 to 20-fold enrichment you will end up having to sift through thousands of results. It si far better to employ a series of simple filters to remove undesirable compounds before undertaking the time-consuming and resource intensive docking study.
+
+There are now many publicly available sources of molecules a few are listed below.
+
+* [Enamine](https://enamine.net)
+* [eMolecules](https://www.emolecules.com)
+* [PubChem](https://pubchem.ncbi.nlm.nih.gov)
+* [ChEMBL](https://www.ebi.ac.uk/chembl/)
+* [ZINC](http://zinc.docking.org)
+
+In addition, there are tools that allow the user to enumerate large libraries of compounds such as [SmiLab](http://melolab.org/smilib/), which enumerates combinatorial libraries at rates of approximately 9,000,000 molecules per minute on fast computers.
+
+### Using DataWarrior
+
+DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). This tutorial will give an example of a workflow that might be used to selecting molecules for a docking run. The example chosen is actually from the [Open Source Malaria](https://github.com/OpenSourceMalaria/Series3/wiki/Origins-of-OSM-Series-3) project were OSM-S-106 is a novel inhibitor of PfηCarbonic Anhydrase.
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/OSM_S_106.png)
