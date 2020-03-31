@@ -26,8 +26,19 @@ A search of ChEMBL identifies over 100,000 benzenesulphonamides, these were down
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior1.png)
 
-You may have various 2D and 3D viewer panes open, you can close these and open the table view as shown above. The number of molecules displayed in the table is shown at the bottom of the table, in this case 110443. We want to filter these molecules based on a variety of calculated properties such as Mol Weight, LogP etc. From the top menu bar select "Chemistry" then select "Calculate Properties" from the "From Chemical Structure" menu item.
+You may have various 2D and 3D viewer panes open, you can close these and open the table view as shown above. The number of molecules displayed in the table is shown at the bottom of the table, in this case 110443. We want to filter these molecules based on a variety of calculated properties such as Mol Weight, LogP etc. From the top menu bar select "Chemistry" then select "Calculate Properties" from the "From Chemical Structure" menu item. These gives a dialog with the option to calculate a variety physicochemical properties and descriptors. Choose a selection of descriptors and click OK.
 
-![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior2.png)
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrrior2.png)
+
+As you can see in the image there are a number of things we can use to exclude molecules, a number contain undesirable functional groups. Some are very molecular weight, you probably want to aim for <400, there are some that have extreme values for calculated logP you probably want between 0 and 4, some also have very high polar surface area, compounds with TPSA > 110 tend to have poor oral absorption. There is a report on the properties of "drug-like" molecules [here](https://www.cambridgemedchemconsulting.com/news/files/20yRo5_Meeting_report.pdf).
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior4.png)
+
+We can also exclude tertiary sulphonamides since these are unlikely to be able to bind to the zinc
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior5.png)
+
+This filters the selection down from over 110,000 to around 12,000.
+
 
 
