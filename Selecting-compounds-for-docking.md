@@ -42,6 +42,7 @@ This filters the selection down from over 110,000 to around 12,000. You can furt
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior6.png)
 
+This may take a little while depending on the number of molecules, but you can then select interesting examples from each cluster.
 
 
 
