@@ -22,7 +22,7 @@ DataWarrior is a free application for visualisation, filtering and analysis of c
 
 Since carbonic anhydrase has a zinc atom in the active site it is reasonable to assume that the sulphonamide binds to the zinc as is found in [this example](http://www.rcsb.org/3d-view/6QUT?preset=ligandInteraction&sele=J8N). A reasonable strategy might be to dock a range of aryl sulphonamides to try and identify interesting novel ligands.
 
-A search of ChEMBL identifies over 100,000 benzenesulphonamides, these were downloaded as a single sdf file. Open DataWarrior and then from the File choose "Open", navigate to the downloaded sdf file and import it. 
+A search of ChEMBL identifies over 110,000 benzenesulphonamides, these were downloaded as a single sdf file. Open DataWarrior and then from the File choose "Open", navigate to the downloaded sdf file and import it. 
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior1.png)
 
@@ -38,7 +38,10 @@ We can also exclude tertiary sulphonamides since these are unlikely to be able t
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior5.png)
 
-This filters the selection down from over 110,000 to around 12,000.
+This filters the selection down from over 110,000 to around 12,000. You can further refine the list by looking at other descriptors or Delete invisible rows (from data menu) and then choose "Cluster compounds" from the Chemistry menu.
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior6.png)
+
 
 
 
