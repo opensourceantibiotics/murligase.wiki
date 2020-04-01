@@ -67,7 +67,7 @@ and you should see the Smina help.
 
 ## Datawarrior chemically intelligent spreadsheet
 
-DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). 
+DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). There is a [demo workflow here](https://github.com/opensourceantibiotics/murligase/wiki/Selecting-compounds-for-docking) that gives you an idea how you might go about selecting/filtering a compound dataset prior to running a docking exercise. 
 
 ![notebook](https://opensourceantibiotics.github.io/murligase/CompChemTools/DataWarrior.png)
 
