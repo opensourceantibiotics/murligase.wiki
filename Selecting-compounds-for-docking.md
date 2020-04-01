@@ -2,7 +2,7 @@
 
 Whilst it is possible to get access to vast numbers of molecules, simply plugging one of these vast libraries into docking engine is a huge waste of resources and time since many of the compounds may be unattractive as a starting point (High Molecular Weight, extreme LogP, high TPSA, presence of reactive, or assay interfering groups).
 
- In addition, since the docking tools often only give a 10 to 20-fold enrichment you will end up having to sift through thousands of results. It si far better to employ a series of simple filters to remove undesirable compounds before undertaking the time-consuming and resource intensive docking study.
+ In addition, since the docking tools often only give a 10 to 20-fold enrichment you will end up having to sift through thousands of results. It is far better to employ a series of simple filters to remove undesirable compounds before undertaking the time-consuming and resource intensive docking study.
 
 There are now many publicly available sources of molecules a few are listed below.
 
