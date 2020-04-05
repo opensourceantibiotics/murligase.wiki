@@ -106,7 +106,7 @@ We can now send commands to Pymol using this port.
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/PymolStart.png)
 
-You can read more about the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ViewingDockingResultsTest.html) and download the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/Visualisation.zip).
+You can read more about the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ViewingDockingResultsTest/ViewingDockingResultsTest.html) and download the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/Visualisation.zip).
 
 Key section on sending commands to Pymol is shown below, the full [list of available command is here]( https://pymol.org/pymol-command-ref.html).
 
