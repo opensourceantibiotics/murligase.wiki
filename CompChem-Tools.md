@@ -114,7 +114,7 @@ Key section on sending commands to Pymol is shown below, the full [list of avail
 
 If you have selected more than one molecule from the docking you should be able to browse through them using the buttons highlighted in red in the bottom write corner of the Pymol window.
 
-![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/PymolDocked.png)
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/pymolscreenshot.png)
 
 
 ## A Jupyter Notebook to access structures and data from the master worksheet
