@@ -65,6 +65,10 @@ You can then check it is all working by typing in the Terminal
 
 and you should see the Smina help.
 
+
+***
+
+
 ## Datawarrior chemically intelligent spreadsheet
 
 DataWarrior is a free application for visualisation, filtering and analysis of chemical datasets. Most of DataWarrior's functionality is described in detail in its user manual. DataWarrior installers for Linux, Macintosh and Windows can be downloaded from the [download page](http://www.openmolecules.org/datawarrior/download.html). There is a [demo workflow here](https://github.com/opensourceantibiotics/murligase/wiki/Selecting-compounds-for-docking) that gives you an idea how you might go about selecting/filtering a compound dataset prior to running a docking exercise. 
@@ -74,10 +78,16 @@ DataWarrior is a free application for visualisation, filtering and analysis of c
 There is a video describing it's use here [https://youtu.be/ReaPf9xmTR8](https://youtu.be/ReaPf9xmTR8)
 
 
+***
+
 
 
 ## A Jupyter Notebook to aid Docking to MurD protein
 This notebook implements a typical protocol for docking ligands to a target protein. It uses RDKit (http://www.rdkit.org) to generate a number of reasonable conformations for each ligand and then uses SMINA (https://sourceforge.net/projects/smina/) to do the docking. Two methods of docking are implemented, the first docks into a rigid receptor, the second sets the protein side-chains around the active site to be flexible. Bear in mind flexible docking will be much, much slower. In the optional final step the resulting docked poses are rescored using a random forest model described in this publication [DOI](https://doi.org/10.1038/srep46710). You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ConformationGenerationDocking.html) and you can download a folder containing the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/UsingSmina.zip).
+
+
+***
+
 
 ## A Jupyter Notebook to select and visualise molecules from the docking notebook (experimental).
 Having run the docking experiment the next task is to select molecules for purchase/testing, while you could simply select the top 10% scoring structures it is always worth having a look at the docked structures to see if any have bad conformations or contain reactive functional groups. This notebook aims to help with the sorting and selecting.
@@ -116,6 +126,10 @@ If you have selected more than one molecule from the docking you should be able 
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/pymolscreenshot.png)
 
+
+***
+
+
 ## A Jupyter Notebook to interact with the IBM RXN API
 
 [IBM RXN](https://rxn.res.ibm.com/) is a free web service for predicting reactions and retrosynthesis described in [this publication](https://chemrxiv.org/articles/Molecular_Transformer_for_Chemical_Reaction_Prediction_and_Uncertainty_Estimation/7297379).
@@ -129,6 +143,8 @@ To install use PIP
 `pip install rxn4chemistry`
 
 You then need to register and get an api key here https://rxn.res.ibm.com/rxn/user/profile.
+
+If you have used the Jupyter notebooks above you have probably installed all the python libraries needed.
 
 The website gives instructions on how to access the various api elements, the following Jupyter notebook uses the retrosynthesis option.
 
@@ -161,6 +177,10 @@ There are limits to how often you can poll the server so we need to include a de
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/0-0.png)
 
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/retrosynthesis.html)  and you can [download the notebook and a demo input file here](https://opensourceantibiotics.github.io/murligase/CompChemTools/IBMRXN.zip).
+
+
+***
+
 
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
