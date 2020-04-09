@@ -160,7 +160,7 @@ There are limits to how often you can poll the server so we need to include a de
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/0-0.png)
 
-You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/retrosynthesis.html) 
+You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/retrosynthesis.html)  and you can [download the notebook and a demo input file here](https://opensourceantibiotics.github.io/murligase/CompChemTools/IBMRXN.zip).
 
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
