@@ -116,6 +116,9 @@ If you have selected more than one molecule from the docking you should be able 
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/pymolscreenshot.png)
 
+## A Jupyter Notebook to interact with the IBM RXN API
+
+[IBM RXN](https://rxn.res.ibm.com/) is a free web service for predicting reactions and retrosynthesis described in [this publication](https://chemrxiv.org/articles/Molecular_Transformer_for_Chemical_Reaction_Prediction_and_Uncertainty_Estimation/7297379).
 
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
