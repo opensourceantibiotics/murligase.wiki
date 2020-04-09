@@ -130,6 +130,31 @@ To install use PIP
 
 You then need to register and get an api key here https://rxn.res.ibm.com/rxn/user/profile.
 
+The website gives instructions on how to access the various api elements, the following Jupyter notebook uses the retrosynthesis option.
+
+The first part of the script imports a set of selected structures from a docking run and displays the structures in a Pandas data frame.
+
+`selected_df = PandasTools.LoadSDF(SelectedsdfFilePath,molColName='Molecule', removeHs=True)`
+
+We then add a SMILES string we will use to send to the web service.
+
+`selected_df['SMILES'] = selected_df.Molecule.apply(Chem.MolToSmiles)`
+
+You can then choose the molecule you want to make, and submit the SMILES for retrosynthesis suggestions.
+
+`response = rxn4chemistry_wrapper.predict_automatic_retrosynthesis(product=theSMILES)`
+
+`# rerun this until the status is 'SUCCESS', keep in mind the server allows only 5 requests per minute`
+`# and a timeout between consecutive requests of 2 seconds`
+`#If it times out, wait a couple of minutes and rerun.`
+
+`import time`
+
+`while True:
+        results = rxn4chemistry_wrapper.get_predict_automatic_retrosynthesis_results(response['prediction_id'])
+        if results['status'] == 'SUCCESS':
+                break
+    time.sleep(30) #check every 30 secs`
 
 
 
