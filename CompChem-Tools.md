@@ -120,6 +120,20 @@ If you have selected more than one molecule from the docking you should be able 
 
 [IBM RXN](https://rxn.res.ibm.com/) is a free web service for predicting reactions and retrosynthesis described in [this publication](https://chemrxiv.org/articles/Molecular_Transformer_for_Chemical_Reaction_Prediction_and_Uncertainty_Estimation/7297379).
 
+> Similar to other work, we treat reaction prediction as a machine translation problem between SMILES strings of reactants-reagents and the products. We show that a multi-head attention Molecular Trans-former model outperforms all algorithms in the literature, achieving a top-1 accuracy above 90% on a common benchmark dataset. Our algorithm requires no handcrafted rules, and accurately predicts subtle chemical transformations. Crucially, our model can accurately estimate its own uncertainty, with an uncertainty score that is 89% ac-curate in terms of classifying whether a prediction is correct. Furthermore, we show that the model is able to handle inputs without reactant-reagent split and including stereochemistry, which makes our method universally applicable
+
+It can be accessed via a web interface at https://rxn.res.ibm.com/rxn/sign-in and it also has a documented API which was updated recently. A python wrapper for the IBM RXN api has been published and it was available on GitHub. https://github.com/rxn4chemistry/rxn4chemistry
+
+To install use PIP
+
+`pip install rxn4chemistry`
+
+You then need to register and get an api key here https://rxn.res.ibm.com/rxn/user/profile.
+
+
+
+
+
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.html) and you can [download the notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.ipynb.zip).
