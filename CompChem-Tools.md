@@ -156,6 +156,9 @@ You can then choose the molecule you want to make, and submit the SMILES for ret
                 break
     time.sleep(30) #check every 30 secs`
 
+There are limits to how often you can poll the server so we need to include a delay. Once it has completed we can get the results
+
+![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/0-0.png)
 
 
 
