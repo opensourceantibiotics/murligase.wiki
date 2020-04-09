@@ -132,7 +132,7 @@ If you have selected more than one molecule from the docking you should be able 
 
 ## A Jupyter Notebook to interact with the IBM RXN API
 
-[IBM RXN](https://rxn.res.ibm.com/) is a free web service for predicting reactions and retrosynthesis described in [this publication](https://chemrxiv.org/articles/Molecular_Transformer_for_Chemical_Reaction_Prediction_and_Uncertainty_Estimation/7297379).
+[IBM RXN](https://rxn.res.ibm.com) is a free web service for predicting reactions and retrosynthesis described in a couple of publications, [reaction prediction](https://t.co/HSF7MEtJ28?amp=1) and [the multi-step retrosynthesis algorithm](https://t.co/keXMAcN7H2?amp=1).
 
 > Similar to other work, we treat reaction prediction as a machine translation problem between SMILES strings of reactants-reagents and the products. We show that a multi-head attention Molecular Trans-former model outperforms all algorithms in the literature, achieving a top-1 accuracy above 90% on a common benchmark dataset. Our algorithm requires no handcrafted rules, and accurately predicts subtle chemical transformations. Crucially, our model can accurately estimate its own uncertainty, with an uncertainty score that is 89% ac-curate in terms of classifying whether a prediction is correct. Furthermore, we show that the model is able to handle inputs without reactant-reagent split and including stereochemistry, which makes our method universally applicable
 
