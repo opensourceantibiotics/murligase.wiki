@@ -44,7 +44,7 @@ This filters the selection down from over 110,000 to around 12,000. You can furt
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior6.png)
 
-This may take a little while depending on the number of molecules, but you can then select interesting examples from each cluster or you can simply choose the "Is representative" option. Then choose "Save Special" from the File menu to save as an sdf file.
+This may take a little while depending on the number of molecules, but you can then select interesting examples from each cluster or you can simply choose the "Is representative" option. Then choose "Save Special" from the File menu to save as an sdf file. This is the file that will be used as the input for docking.
 
 
 
