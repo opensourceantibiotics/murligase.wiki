@@ -26,7 +26,9 @@ A search of ChEMBL identifies over 110,000 benzenesulphonamides, these were down
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrior1.png)
 
-You may have various 2D and 3D viewer panes open, you can close these and open the table view as shown above. The number of molecules displayed in the table is shown at the bottom of the table, in this case 110443. We want to filter these molecules based on a variety of calculated properties such as Mol Weight, LogP etc. From the top menu bar select "Chemistry" then select "Calculate Properties" from the "From Chemical Structure" menu item. These gives a dialog with the option to calculate a variety physicochemical properties and descriptors. Choose a selection of descriptors and click OK.
+You may have various 2D and 3D viewer panes open, you can close these and open the table view as shown above. The number of molecules displayed in the table is shown at the bottom of the table, in this case 110443. It is possible that the input structures contain some salts or hydrates, from the "From Chemical Structure" menu select "Add Largest Fragment". This removes counter ions from salts, removes water molecules etc. The cleaned largest structure is then written into a new structure column. If the option Neutralize charges is selected, then DataWarrior tries to remove charges to neutralize the overall molecule.
+
+We want to filter these molecules based on a variety of calculated properties such as Mol Weight, LogP etc. From the top menu bar select "Chemistry" then select "Calculate Properties" from the "From Chemical Structure" menu item. These gives a dialog with the option to calculate a variety physicochemical properties and descriptors. Choose a selection of descriptors and click OK.
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/datawarrrior2.png)
 
