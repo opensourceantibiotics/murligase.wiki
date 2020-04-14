@@ -80,6 +80,16 @@ There is a video describing it's use here [https://youtu.be/ReaPf9xmTR8](https:/
 
 ***
 
+## Getting Protein minus ligand files from PyMOL
+
+* Select ligand, from “Action menu” select “extract object”
+* This will extract the ligand and create a separate object
+* The protein and ligand can then be Exported independently
+
+The is a video demonstrating this here [https://www.youtube.com/embed/enr06ZVKgDY](https://www.youtube.com/embed/enr06ZVKgDY).
+
+***
+
 
 
 ## A Jupyter Notebook to aid Docking to MurD protein
