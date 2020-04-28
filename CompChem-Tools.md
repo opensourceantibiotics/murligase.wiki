@@ -13,6 +13,8 @@ To run these tools you will need a little familiarity with using the command-lin
 
 Install Conda using the instructions here [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
 
+The following installs a variety of useful packages (you will not need all), if you only want to install those essential for running the Jupyter notebook I've added a .yml file in the folder that you download containing the notebook below. You can use this to only install the essential packages.
+
 Then in a terminal window type
 
 	conda install jupyter
@@ -23,6 +25,8 @@ Then in a terminal window type
 	conda install pandas
 	conda install matplotlib
 	conda install seaborn
+	conda install open babel
+	conda install py3dmol
 
 You should now have all the components installed to run Jupyter notebook. To run a notebook you need to use the Terminal to navigate to the folder containing the notebook, use the unix command [cd](https://en.wikipedia.org/wiki/Cd_(command)) (change directory) followed by the path to the folder.
 
@@ -33,7 +37,7 @@ If you then type [ls](https://en.wikipedia.org/wiki/Ls) (List) you should a list
 	ls
 	373ligand_only.pdb			protein_minus_ligand.pdb
 	ConformationGenerationDocking.ipynb	protein_plus_373ligand.pdb
-	asinexSelection.sdf
+	asinexSelection.sdf			environment.yml
 
 To start the Jupyter kernel in the Terminal type
 
@@ -95,6 +99,18 @@ There is a video demonstrating this here [https://www.youtube.com/embed/enr06ZVK
 ## A Jupyter Notebook to aid Docking to MurD protein
 This notebook implements a typical protocol for docking ligands to a target protein. It uses RDKit (http://www.rdkit.org) to generate a number of reasonable conformations for each ligand and then uses SMINA (https://sourceforge.net/projects/smina/) to do the docking. Two methods of docking are implemented, the first docks into a rigid receptor, the second sets the protein side-chains around the active site to be flexible. Bear in mind flexible docking will be much, much slower. In the optional final step the resulting docked poses are rescored using a random forest model described in this publication [DOI](https://doi.org/10.1038/srep46710). You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ConformationGenerationDocking.html) and you can download a folder containing the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/UsingSmina.zip).
 
+This folder contains a .ylm file that can be used to install all the packages needed to run the notebook.
+
+cd to the folder then type the following in the terminal
+
+	conda env create -n myenv -f environment.yml
+
+This creates an environment containing the packages to run the notebook. Now type the following
+
+	conda activate myenv
+	jupyter notebook
+
+The notebook is ready, with links to the demo files.
 There is now a video showing this process here [https://youtu.be/xk8Ny8eDlfU](https://youtu.be/xk8Ny8eDlfU).
 
 ***
