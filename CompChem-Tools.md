@@ -113,6 +113,8 @@ This creates an environment containing the packages to run the notebook. Now typ
 The notebook is ready, with links to the demo files.
 There is now a video showing this process here [https://youtu.be/xk8Ny8eDlfU](https://youtu.be/xk8Ny8eDlfU).
 
+You can type “conda env list” to see all the projects you have created.
+
 ***
 
 
