@@ -129,6 +129,19 @@ To do this we need a couple of other tools these can be installed by typing the 
 
 py3Dmol allows display of 3D structures in the Jupyter notebook, openbabel is a cheminformatics library and pymol is a molecular viewer for both biomolecules and small molecules.
 
+As before this folder contains a .ylm file that can be used to install all the packages needed to run the notebook.
+
+cd to the folder containing the notebook and .yml file then type the following in the terminal (replacing myprojectname with something more memorable)
+
+	conda env create -n myprojectname -f environment.yml
+
+This creates an environment containing the packages to run the notebook. Now type the following
+
+	conda activate myprojectname
+	jupyter notebook
+
+The notebook is ready, with links to the demo files.
+
 The notebook uses the result of the Docking/Scoring notebook (Alldata.sdf.gz) as input and the protein that was used for the docking (protein_minus_ligand.pdb). As it is written it assumes these two files are in the same folder as the notebook.
 
 ![terminal](https://opensourceantibiotics.github.io/murligase/CompChemTools/DockingSelection.png)
