@@ -101,13 +101,13 @@ This notebook implements a typical protocol for docking ligands to a target prot
 
 This folder contains a .ylm file that can be used to install all the packages needed to run the notebook.
 
-cd to the folder then type the following in the terminal
+cd to the folder containing the notebook and .yml file then type the following in the terminal (replacing myprojectname with something more memorable)
 
-	conda env create -n myenv -f environment.yml
+	conda env create -n myprojectname -f environment.yml
 
 This creates an environment containing the packages to run the notebook. Now type the following
 
-	conda activate myenv
+	conda activate myprojectname
 	jupyter notebook
 
 The notebook is ready, with links to the demo files.
