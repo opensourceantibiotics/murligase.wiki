@@ -13,10 +13,11 @@ To run these tools you will need a little familiarity with using the command-lin
 
 Install Conda using the instructions here [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
 
-The following installs a variety of useful packages (you will not need all), if you only want to install those essential for running the Jupyter notebook I've added a .yml file in the folder that you download containing the notebook below. You can use this to only install the essential packages.
+The following installs a variety of useful packages (you will not need all), if you only want to install those essential for running the Jupyter notebook I've added a .yml file in the folder that you download containing the notebook below. You can use this to only install the essential packages. First add another search channel conda-forge (https://conda-forge.org) which has much of the scientific software.
 
 Then in a terminal window type
 
+	conda config --add channels conda-forge
 	conda install jupyter
 	conda install -c rdkit rdkit
 	conda install numpy
@@ -25,7 +26,7 @@ Then in a terminal window type
 	conda install pandas
 	conda install matplotlib
 	conda install seaborn
-	conda install open babel
+	conda install openbabel
 	conda install py3dmol
 
 You should now have all the components installed to run Jupyter notebook. To run a notebook you need to use the Terminal to navigate to the folder containing the notebook, use the unix command [cd](https://en.wikipedia.org/wiki/Cd_(command)) (change directory) followed by the path to the folder.
