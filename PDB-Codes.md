@@ -1,4 +1,5 @@
-These are the PDB codes relevant to this project with a short description of each.
+These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound.
 
-**Code**        **Organism**        **Enzyme**        **Ligand(s)**
-3UAG            _E. coli_             MurD              ADP + substrate  
+3UAG: _E. coli_ MurD with ADP + substrate  
+1E8C: _E. coli_ MurE with substrate
+2XJA: _M. tuburculosis_ MurE with ADP + substrate
