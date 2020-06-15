@@ -8,7 +8,7 @@
 
 ### [[CompChem Tools]]
 
-### [[PDB Codes]]
+### [[Structural Biology]]
 
 ### Screening Activities
 [[Current Status of Screening]]
