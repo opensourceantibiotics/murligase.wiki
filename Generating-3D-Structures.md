@@ -13,7 +13,7 @@ From the command-line
 `obabel –isdf  '/path_to_file/2Dstructures.sdf' -osdf   -O '/ path_to_file/3Dstructures.sdf' --gen3d `
 
 
-where -isdf defines the input file type and -osdf the output file type.
+where -isdf defines the input file type and -osdf the output file type. OpenBabel can import a wide variety of file formats including sdf, mol, xyz, smiles.
 
 Full details of the [OpenBabel commands can be found here](https://open-babel.readthedocs.io/en/latest/index.html)
 
@@ -26,3 +26,9 @@ The same command can be elicited from iBabel as shown below.
 [DataWarrior](http://www.openmolecules.org/datawarrior/download.html) is a free application for visualisation, filtering and analysis of chemical datasets. After loading the file containing the 2D structures you can generate a file containing 3D structures by selecting the "Generate Conformers" menu item and then setting the Max Conformer count to 1 and selecting the "Write to file" option as shown below.
 
 ![Datawarrior3D](https://opensourceantibiotics.github.io/murligase/CompChemTools/Datawarrior3D.png)
+
+
+The 2D and 3D files can then be compare in the Viewer in iBabel.
+
+![compare2D3D](https://opensourceantibiotics.github.io/murligase/CompChemTools/compare2D3D.png)
+
