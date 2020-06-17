@@ -20,3 +20,9 @@ Full details of the [OpenBabel commands can be found here](https://open-babel.re
 The same command can be elicited from iBabel as shown below.
 
 ![iBable3D](https://opensourceantibiotics.github.io/murligase/CompChemTools/iBabel3D.png)
+
+### Using DataWarrior
+
+[DataWarrior](http://www.openmolecules.org/datawarrior/download.html) is a free application for visualisation, filtering and analysis of chemical datasets. After loading the file containing the 2D structures you can generate a file containing 3D structures by selecting the "Generate Conformers" menu item and then setting the Max Conformer count to 1 and selecting the "Write to file" option as shown below.
+
+![Datawarrior3D](https://opensourceantibiotics.github.io/murligase/CompChemTools/Datawarrior3D.png)
