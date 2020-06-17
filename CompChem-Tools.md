@@ -94,8 +94,13 @@ There is a video describing it's use here [https://youtu.be/ReaPf9xmTR8](https:/
 There is a video demonstrating this here [https://www.youtube.com/embed/enr06ZVKgDY](https://www.youtube.com/embed/enr06ZVKgDY).
 
 ***
+## Generating 3D chemical structures
 
+There are a number of desktop drawing packages that will allow the user to create 2D chemical structures, these are fine for use in reports, schemes etc. but any modelling will need to be done on a 3D structure. In addition it is possible to download datasets of structures in SMILES format.
 
+There are several options for generating 3D structures from 1D (SMILES) or 2D (mol, sdf, cdx etc.) starting points, both desktop tools and online resources. This page has more [details of the various options](https://github.com/opensourceantibiotics/murligase/wiki/Generating-3D-Structures).
+
+***
 
 ## A Jupyter Notebook to aid Docking to MurD protein
 This notebook implements a typical protocol for docking ligands to a target protein. It uses RDKit (http://www.rdkit.org) to generate a number of reasonable conformations for each ligand and then uses SMINA (https://sourceforge.net/projects/smina/) to do the docking. Two methods of docking are implemented, the first docks into a rigid receptor, the second sets the protein side-chains around the active site to be flexible. Bear in mind flexible docking will be much, much slower. In the optional final step the resulting docked poses are rescored using a random forest model described in this publication [DOI](https://doi.org/10.1038/srep46710). You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ConformationGenerationDocking.html) and you can download a folder containing the notebook and the [necessary files here](https://opensourceantibiotics.github.io/murligase/CompChemTools/UsingSmina.zip).
