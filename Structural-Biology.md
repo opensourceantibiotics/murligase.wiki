@@ -15,3 +15,7 @@ MurD: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD
 MurE: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECA
 
 Other views of the targets with fragments bound can be found embedded in the wiki pages ([MurD](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurD-fragment-screen) and [MurE](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurE-fragment-screen))
+
+**PDB Files**
+
+The PDB files of original hits bound to MurD and MurE are [available to download](https://github.com/opensourceantibiotics/murligase/tree/master/WikiFiles/PDBfiles).
