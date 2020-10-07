@@ -8,7 +8,7 @@ All four enzymes are topologically similar.
 * MurE ligase or UDP-N-acetylmuramoyl-L-alaninyl-D-glutamate-2,6-diaminopimelate ligase adds meso-diaminpimelate to peptidoglycans.
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycans.
 
-**Background: **
+Background:
 Mur ligases as targets for new antibiotics [DOI](https://openlabnotebooks.org/mur-ligases-as-targets-for-new-antibiotics/)
 
 ## Structure of Enzyme
