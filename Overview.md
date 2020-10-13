@@ -4,6 +4,7 @@ Mur ligase are a set of four Mur ubiquitin ligase enzymes: MurC, MurD, MurE, Mur
 
 Background:
 Mur ligases as targets for new antibiotics [DOI](https://openlabnotebooks.org/mur-ligases-as-targets-for-new-antibiotics/)
+
 All four enzymes are topologically similar. 
 
 ## Chemistry of Enzymes
