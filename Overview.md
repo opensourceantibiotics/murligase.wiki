@@ -6,7 +6,7 @@ All four enzymes are topologically similar.
 ## Chemistry of Enzymes
 
 * MurC ligase or UDP-N-acetylmuramoyl-L-alanine ligase adds L-alanine to peptidoglycans.
-
+![](file:///C:/Users/10749/Desktop/MurC.jpg)
 * MurD ligase or UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase catalyzes the conversion of UDP-N-acetylmuramoyl-L-alanine (UMA), D-glutamate and ATP to UDP-N-acetylmuramoyl-L-alanine-D-glutamate and ADP. I.e. adds D-glutamate to peptidoglycans. 
 
 * MurE ligase or UDP-N-acetylmuramoyl-L-alaninyl-D-glutamate-2,6-diaminopimelate ligase adds meso-diaminpimelate to peptidoglycans.
