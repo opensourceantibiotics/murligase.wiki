@@ -3,13 +3,25 @@ Many of the most effective antibiotics target fundamental pathways such as, bact
 Mur ligase are a set of four Mur ubiquitin ligase enzymes: MurC, MurD, MurE, MurF which catalyze the addition of a short polypeptide to UDP-D-acetylmuramic acid in the process of bacterial cell wall buildup from peptidoglycans. The four enzymes, MurC, MurD, MurE, and MurF catalyze sequential ATP‐dependent ligations to the growing peptide chain of the developing peptidoglycan unit.<br>
 All four enzymes are topologically similar. 
 
+## Chemistry of Enzymes
+
 * MurC ligase or UDP-N-acetylmuramoyl-L-alanine ligase adds L-alanine to peptidoglycans.
+
 * MurD ligase or UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase catalyzes the conversion of UDP-N-acetylmuramoyl-L-alanine (UMA), D-glutamate and ATP to UDP-N-acetylmuramoyl-L-alanine-D-glutamate and ADP. I.e. adds D-glutamate to peptidoglycans. 
+
 * MurE ligase or UDP-N-acetylmuramoyl-L-alaninyl-D-glutamate-2,6-diaminopimelate ligase adds meso-diaminpimelate to peptidoglycans.
+
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycans.
+
+
+
 
 Background:
 Mur ligases as targets for new antibiotics [DOI](https://openlabnotebooks.org/mur-ligases-as-targets-for-new-antibiotics/)
+
+
+
+
 
 ## Structure of Enzyme
 The enzyme mechanism has been studied [DOI](http://dx.doi.org/10.1006/jmbi.1999.2800) and multiple crystal structures published. The image below shows PDB code [3uag](https://www.rcsb.org/structure/3uag) highlighting the position of ADP (coloured blue) and UDP-N-acetylmuramoyl-L-alanine (UMA coloured green) for MurD Escherichia coli (strain K12).
