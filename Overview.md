@@ -13,8 +13,7 @@ All four enzymes are topologically similar.
 
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycans.
 
-https://github.com/opensourceantibiotics/murligase/issues/29#issue-720219964
-
+![MurFamily](https://user-images.githubusercontent.com/58538740/95865100-2bed7000-0d5e-11eb-8927-3e2103e0c85c.jpg)
 
 Background:
 Mur ligases as targets for new antibiotics [DOI](https://openlabnotebooks.org/mur-ligases-as-targets-for-new-antibiotics/)
