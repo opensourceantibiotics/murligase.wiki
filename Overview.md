@@ -17,7 +17,7 @@ All four enzymes are topologically similar.
 
 * MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycan stems and achieves UDP-MurNAc-L-Ala-D-Glu-mA2pm/L-Lys-D-Ala-D-Ala, also known as UDP-N-acetylmuramoyl:pentapeptide (UMPP).
 
-![MurFamily](https://user-images.githubusercontent.com/58538740/95865100-2bed7000-0d5e-11eb-8927-3e2103e0c85c.jpg)
+![MurFamily](WikiFiles/MurFamilyChemistry.jpg)
 
 
 
