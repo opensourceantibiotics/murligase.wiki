@@ -1,6 +1,15 @@
 # Computational Chemistry Tools
 
-Whilst there are number of Open Source computational toolkits and command-line tools they often present a step learning curve for new users. In an effort to provide a simpler environment to access these tools this page will highlight a series of Jupyter notebooks that users can use to run key computational studies that might be undertaken in a drug discovery project.
+[RSC CICAG](http://www.rsccicag.org) has hosted a number of workshops for key Open-Source chem software, these workshops are now all available on YouTube.
+
+DataWarrior https://youtu.be/Is2hLqqSFvM <br>
+PyMOL https://youtu.be/qOxS2wqajdg <br>
+GoogleCoLab https://youtu.be/KEIpJ50Jc0w <br>
+ChEMBL https://youtu.be/zpzJutFTtL4 <br>
+Fragalysis https://youtu.be/LVWd50CgU4g <br>
+Knime https://youtu.be/lP0Yh6kKNsA <br>
+
+Whilst there are also number of Open Source computational toolkits and command-line tools they often present a step learning curve for new users. In an effort to provide a simpler environment to access these tools this page will highlight a series of Jupyter notebooks that users can use to run key computational studies that might be undertaken in a drug discovery project.
 
 To use these notebooks you will need to have Jupyter and a number of Python libraries installed. The easiest way to do this is to use Anaconda. Anaconda is a modern package manager and seems to be becoming the preferred source of scientific software. 
 
