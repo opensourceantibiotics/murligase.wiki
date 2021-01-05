@@ -9,15 +9,15 @@ All four enzymes are topologically similar.
 
 ## Chemistry of Enzymes
 
-* MurC ligase or UDP-N-acetylmuramoyl-L-alanine ligase adds L-alanine to the UDP precursor---UDP-MurNAc (UNAM) and generates UDP-N-acetylmuramoyl-L-alanine (UMA).
+* **MurC ligase** or UDP-N-acetylmuramoyl-L-alanine ligase adds L-alanine (**L-Ala**) to the UDP precursor---UDP-MurNAc (**UNAM**) and generates UDP-N-acetylmuramoyl-L-alanine (**UMA**).
 
-* MurD ligase or UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase catalyzes the conversion of UMA, D-glutamate and ATP to UDP-N-acetylmuramoyl-L-alanine-D-glutamate and ADP, giving UDP-MurNAc-L-Ala-D-Glu (UMAG).
+* **MurD ligase** or UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase catalyzes the conversion of **UMA**, D-glutamate (**D-Glu**) and ATP to UDP-N-acetylmuramoyl-L-alanine-D-glutamate and ADP, giving UDP-MurNAc-L-Ala-D-Glu (**UMAG**).
 
-* MurE ligase or UDP-N-acetylmuramoyl-L-alaninyl-D-glutamate-2,6-diaminopimelate ligase adds meso-diaminpimelate (mA2pm) to UMAG and forms UDP-MurNAc-L-Ala-D-Glu-mA2pm, also known as UDP-N-acetylmuramoyl:tripeptide (UMT).
+* **MurE ligase** or UDP-N-acetylmuramoyl-L-alaninyl-D-glutamate-2,6-diaminopimelate ligase adds meso-diaminpimelate (**mA2pm**) to UMAG and forms UDP-MurNAc-L-Ala-D-Glu-mA2pm, also known as UDP-N-acetylmuramoyl:tripeptide (**UMT**).
 
-* MurF ligase or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine to peptidoglycan stems and achieves UDP-MurNAc-L-Ala-D-Glu-mA2pm/L-Lys-D-Ala-D-Ala, also known as UDP-N-acetylmuramoyl:pentapeptide (UMPP).
+* **MurF ligase** or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine (**D-Ala-D-Ala**) to peptidoglycan stems and achieves UDP-MurNAc-L-Ala-D-Glu-mA2pm/L-Lys-D-Ala-D-Ala, also known as UDP-N-acetylmuramoyl:pentapeptide (**UMPP**).
 
-![MurFamily](https://user-images.githubusercontent.com/58538740/103380665-7e2e6980-4ae1-11eb-9f47-15b05f882d57.png)
+![MurFamily](https://user-images.githubusercontent.com/58538740/103627975-391d9380-4f36-11eb-84ed-cf5451067b2a.png)
 
 
 ## Mechanism of Enzymes
