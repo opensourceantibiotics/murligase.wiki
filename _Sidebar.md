@@ -2,7 +2,7 @@
 
 ### [[Overview]]
 
-### [[Target Validation]]
+### [[Background and Target Validation]]
 
 ### [[Fragment Screening and Biological Assays]]
 
