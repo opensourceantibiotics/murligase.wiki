@@ -7,8 +7,7 @@
 ### [[Fragment Screening and Biological Assays]]
 
 ### [[CompChem Tools]]
-
-### [[Structural Biology]]
+[[PDB and Fragalysis]]
 
 ### Screening Activities
 [[Current Status of Screening]]
