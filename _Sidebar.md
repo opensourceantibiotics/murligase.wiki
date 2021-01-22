@@ -19,7 +19,7 @@
 
 [[Initial MurE fragment screen]]
 
-[[MurD and MurE fragment screen]]
+[[Enamine kinase inhibitors (MurD/MurE)]]
 
 ### MurE Follow-up
 [[MurE Non-binders]]
