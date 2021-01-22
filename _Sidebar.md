@@ -4,10 +4,10 @@
 
 ### [[Background and Target Validation]]
 
-### [[Fragment Screening and Biological Assays]]
-
 ### [[CompChem Tools]]
 [[PDB and Fragalysis]]
+
+### [[Fragment Screening and Biological Assays]]
 
 ### Screening Activities
 [[Current Status of Screening]]
@@ -26,8 +26,14 @@
 [[Round 1]]
 ### MurD Follow-up
 [Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD---Round-1)
+
+### [[Modification of Existing Inhibitors]]
+
+### [[De Novo Design]]
+
 ### Sources of Data
 [[Open Source Antibiotics Molecules]]
+
 [[Where Things Are]]
 
 ### Project Meetings
