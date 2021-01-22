@@ -32,9 +32,6 @@
 ### [[De Novo Design]]
 
 ### [[Sources of Data]]
-[[Open Source Antibiotics Molecules]]
-
-[[Where Things Are]]
 
 ### Project Meetings
 [[Feb. 27, 2020]]
