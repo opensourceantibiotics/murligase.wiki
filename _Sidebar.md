@@ -15,13 +15,13 @@
 
 ### MurD
 
-[[Initial MurD fragment screen]]
+[[Initial MurD Hits]]
 
 [Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD---Round-1)
 
 ### MurE
 
-[[Initial MurE fragment screen]]
+[[Initial MurE Hits]]
 
 [[MurE Non-binders]]
 
