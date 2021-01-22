@@ -27,7 +27,7 @@
 
 [[Round 1]]
 
-## [[Enamine kinase inhibitors (MurD/MurE)]]
+## [[Enamine Kinase Inhibitors (MurD/MurE)]]
 
 
 ## [[Modification of Existing Inhibitors]]
