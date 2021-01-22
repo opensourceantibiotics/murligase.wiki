@@ -9,7 +9,6 @@
 
 ### [[Fragment Screening and Biological Assays]]
 
-### Screening Activities
 [[Current Status of Screening]]
 
 [[Fragment screening at Diamond XChem]]
