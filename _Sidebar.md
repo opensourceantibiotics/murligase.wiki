@@ -7,9 +7,11 @@
 ### [[CompChem Tools]]
 [[PDB and Fragalysis]]
 
-### [[Fragment Screening and Biological Assays]]
+### Fragment Screening and Biological Assays
 
 [[Current Status of Screening]]
+
+[[Assay Protocols]]
 
 [[Fragment screening at Diamond XChem]]
 
