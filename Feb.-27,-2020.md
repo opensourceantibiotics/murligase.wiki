@@ -1,5 +1,7 @@
 _**Zoom meeting recording**_: https://ucl.zoom.us/rec/share/2cFcfpLNzU9IfZ2d6B7lBPUMRtrkT6a80CBL-aAJyU0h-J0zDY3aoMQWQh34aoM-
 
+Relevant GH Issue: [#18](https://github.com/opensourceantibiotics/murligase/issues/18)
+
 _**Attendees**_
 
 Tobias K., Lizbe K., Frank v. D. (Diamond)
