@@ -8,4 +8,7 @@ We found that the minifrag succinimide (PDB: **7B6J**) also binds to this pocket
 
 Becca steventon, in Chris Dowson's group, tested these compounds in an enzymatic assay.
 
+![GitHub](https://user-images.githubusercontent.com/48554532/121043597-af0b7c80-c7ac-11eb-8fa3-78f7fb68eefb.jpg)
+
+
 3 compounds were identified which were able to reduce enzyme activity ~24% at 1 mM . However, the results weren't consistent across the series and compounds that inhibited enzyme activity we don't have crystal structures of. Taking into account that the compounds are basically brickdust and the lack of structural confirmation we have to conclude that there isn't enough evidence at present to support the hypothesis that the "pocket" is a newly discovered allosteric site. 
