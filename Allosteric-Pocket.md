@@ -14,5 +14,6 @@ Compounds were incubated with MurE for 10 minutes at 37c at 1mM (Compound 16 was
 
 Compounds that were able to reduce the activity of the ligase by more than 35% were carried forward, and their effect on the coupling reaction was determined. Final activity levels were then determined for compounds that were true inhibitors. 
 
+![Percentage activity](https://user-images.githubusercontent.com/48554532/121199868-2f90b280-c86b-11eb-94fd-ec7919c029ba.jpg)
 
 3 compounds were identified which were able to reduce enzyme activity ~23% at 1 mM . However, the results were inconsistent across the series and compounds that were shown to inhibit enzyme activity don't have crystal structures. Taking into account that the compounds are basically brickdust and the lack of structural confirmation we have to conclude that there isn't enough evidence at present to support the hypothesis that the "pocket" is a newly discovered allosteric site. 
