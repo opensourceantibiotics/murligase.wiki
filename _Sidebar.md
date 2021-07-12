@@ -19,7 +19,7 @@
 
 [[Initial MurD Hits]]
 
-[Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD---Round-1)
+[Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD-Round-1)
 
 ### MurE
 
