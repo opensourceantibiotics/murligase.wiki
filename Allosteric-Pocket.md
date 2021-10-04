@@ -6,7 +6,7 @@ In the original fragment screening campaign we noticed that most of the hits wer
 We found that the minifrag succinimide (PDB: **7B6J**) also binds to this pocket. In a follow-on study compounds were designed based on the original fragment hits and the minifrag and 4 crystals structures were obtained (PDB: **7B6L, 7B6M, 7B9W** and **7B6N**). 
 
 
-Becca steventon, in Chris Dowson's group, tested these compounds in an enzymatic assay.
+Becca Steventon, in Chris Dowson's group, tested these compounds in an enzymatic assay.
 
 Compounds were incubated with MurE for 10 minutes at 37c at 1mM (Compound 16 was tested at 0.5mM due to interference with the assay at 1mM). Ligase activity was then determined. 
 
