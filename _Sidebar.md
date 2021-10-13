@@ -38,6 +38,8 @@
 
 ## [[De Novo Design]]
 
+[[XChem EcMurE Atomwise library 1]]
+
 ## [[Sources of Data]]
 
 ## Project Meetings
