@@ -10,4 +10,4 @@ The following images were generated using LigPlot+ v2.2.4:
 
 Other ligands close to the binding site include DMSO and ethylene glycol. These molecules could have different orientations to the ones represented in the .pdb files, and I would consider those areas as potential regions for expanding the compounds.
  
-.pdb files have been uploaded to: WikiFiles/PDBfiles/MurE Structures/
+.pdb files have been uploaded to: [WikiFiles/PDBfiles/MurE Structures](https://github.com/opensourceantibiotics/murligase/tree/master/WikiFiles/PDBfiles/MurE%20Structures)
