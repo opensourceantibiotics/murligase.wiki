@@ -244,6 +244,6 @@ This notebook demonstrates how to get the structures and data from the master wo
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.html) and you can [download the notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.ipynb.zip).
 
 
-##All Open Source Antibiotics structures
+## All Open Source Antibiotics structures
 
 https://opensourceantibiotics.github.io/murligase/CompChemTools/ForIndexing/OSA_data.html
