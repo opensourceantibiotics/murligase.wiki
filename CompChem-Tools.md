@@ -242,3 +242,8 @@ You can read more details of the [notebook here](https://opensourceantibiotics.g
 ## A Jupyter Notebook to access structures and data from the master worksheet
 This notebook demonstrates how to get the structures and data from the master worksheet, then convert the SMILES to molecule objects using RDKit that allow some simple manipulations and visualisations. SMILES (Simplified Molecular Input Line Entry System) is a line notation (a typographical method using printable characters) for entering and representing molecules and reactions. https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html
 You can read more details of the [notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.html) and you can [download the notebook here](https://opensourceantibiotics.github.io/murligase/CompChemTools/OpenSourceAntibioticsGetMolecules.ipynb.zip).
+
+
+##All Open Source Antibiotics structures
+
+https://opensourceantibiotics.github.io/murligase/CompChemTools/ForIndexing/OSA_data.html
