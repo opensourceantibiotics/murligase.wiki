@@ -38,7 +38,7 @@ Radio-labeled precursor incorporation showed these compounds selectively inhibit
 
 * A series of hydroxy-substituted 5-benzylethazolidine-4- compounds were synthesized and tested as inhibitors of Mur ligase. ([DOI](https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cmdc.200900449)) [CHEMBL2170127](https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2170127/) has the strongest inhibitory activity on MurD-F, with an IC50 value between 2 and 6 μm.
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2170127.png" alt="CHEMBL562422" width="550"/>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/CHEMBL2170127.png" alt="CHEMBL562422" width="350"/>
 
 * A virtual screening campaign combining three-dimensional structure-based pharmacophores and molecular docking calculations ([DOI](https://doi.org/10.1016/j.bmcl.2009.03.141)) identified benzene 1,3-dicarboxylic acid derivatives shown to possess dual MurD and MurE inhibitory activity, [CHEMBL562422](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL562422) and [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223).
 
