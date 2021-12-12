@@ -50,7 +50,7 @@ This work has been continued ([DOI](https://doi.org/10.1016/j.bmc.2014.05.058)) 
 
 Steady-state kinetics studies from sequential work ([DOI](https://link.springer.com/article/10.1007/s10822-015-9843-6)) suggested [CHEMBL564223](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL564223) acts as an ATP competitive inhibitor against MurD enzyme. Furan-based benzene mono- and dicarboxylic acid derivatives, like [PubChem2287101](https://pubchem.ncbi.nlm.nih.gov/compound/2287101) possessed promising multiply inhibition activity against S. aureus Mur ligases.
 
-<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/PubChem2287101.png" alt="PubChem2287101" width="350"/> <br>
+<img src="https://github.com/opensourceantibiotics/MurLigase/blob/master/WikiFiles/PubChem2287101.png" alt="PubChem2287101" width="450"/> <br>
 
 
 * Dual inhibitors of MurD and MurE Ligases have been reported [DOI](https://dx.doi.org/10.1021%2Fml300047h) with activities against _Escherichia coli_ and _Staphylococcus aureus_ (IC50 values between 6.4 and 180 μM). An example being [CHEMBL2151317](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL2151317).
