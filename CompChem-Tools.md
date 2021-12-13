@@ -9,7 +9,7 @@ ChEMBL https://youtu.be/zpzJutFTtL4 <br>
 Fragalysis https://youtu.be/LVWd50CgU4g <br>
 Knime https://youtu.be/lP0Yh6kKNsA <br>
 
-Whilst there are also number of Open Source computational toolkits and command-line tools they often present a step learning curve for new users. In an effort to provide a simpler environment to access these tools this page will highlight a series of Jupyter notebooks that users can use to run key computational studies that might be undertaken in a drug discovery project.
+Whilst there are also number of Open Source computational toolkits and command-line tools they often present a step learning curve for new users. (An introduction to another tool, SeeSAR, [was offered to the OSA team](https://github.com/opensourceantibiotics/murligase/issues/59), and can be re-activated) In an effort to provide a simpler environment to access these tools this page will highlight a series of Jupyter notebooks that users can use to run key computational studies that might be undertaken in a drug discovery project.
 
 To use these notebooks you will need to have Jupyter and a number of Python libraries installed. The easiest way to do this is to use Anaconda. Anaconda is a modern package manager and seems to be becoming the preferred source of scientific software. 
 
