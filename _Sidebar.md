@@ -1,66 +1,49 @@
 # Navigation
 
-## [[Overview]]
+## Introduction
 
-## [[Background and Target Validation]]
+### [[Overview]]
 
-## [[CompChem Tools]]
-[[PDB and Fragalysis]]
+### [[Background and Target Validation]]
 
+## Screening Efforts
 
-## [[Current Status of Screening]]
+### [[DSI Poised Fragment Library]]
 
+##### [[Initial MurD Hits]]
 
-## [[DSI Poised Fragment Library]]
+##### [[Initial MurE Hits]]
 
-[[Assay Protocols]]
+##### [[Pocket binding site]]
 
-### MurD
+### [[The Atomwise Library]]
 
-[[Initial MurD Hits]]
+##### [[XChem EcMurE Atomwise library 1]]
 
-[Round 1](https://github.com/opensourceantibiotics/murligase/wiki/MurD-Round-1)
+### [[Enamine Kinase Inhibitors (MurD/MurE)]]
 
-### MurE
+## Fragment Hit to Lead Efforts
 
-[[Initial MurE Hits]]
+### [[MurD Round 1]]
 
-[[MurE Non-binders]]
+### [[MurE Round 1]]
 
-[[Round 1]]
+## Pyrazolopyrimidines
 
-## [[Allosteric Pocket]]
+### [[Modification of Existing Inhibitors]]
 
-## [[Enamine Kinase Inhibitors (MurD/MurE)]]
+## Project Resources and Data
 
+### [[CompChem Tools]]
 
-## [[Modification of Existing Inhibitors]]
+### [[PDB and Fragalysis]]
 
-## [[De Novo Design]]
+### [[Sources of Data]]
 
-[[The Atomwise Library]]
+### [[Assay Protocols]]
 
-[[XChem EcMurE Atomwise library 1]]
+### [[Project Meetings]]
 
-## [[Sources of Data]]
+### [[Newsletters and Other Outreach]]
 
-## Project Meetings
-[[Feb. 27, 2020]]
-
-[[Oct. 6, 2020]]
-
-[[Nov. 4, 2020]]
-
-[[Feb. 9, 2021]]
-
-[[Mar. 9, 2021]]
-
-[[Apr. 13, 2021]]
-
-[[May 11, 2021]]
-
-[[Jun. 8, 2021]]
-
-## [[Newsletters and Other Outreach]]
-
-## [[Project Support]]
+### [[Project Support]]
