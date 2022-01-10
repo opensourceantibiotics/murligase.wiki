@@ -1,4 +1,6 @@
-There are full details of the FragmentScreening-XChem project on the [website](https://www.diamond.ac.uk/Instruments/Mx/Fragment-Screening.html). The DSI-poised fragment library was used for screening against the Mur Ligase projects, it consists of ~768 fragments in 500mM d6-DMSO. The calculated properties of the library are shown below.
+The DSI-poised fragment libaray consists of ~768 fragments in 500 mM d6-DMSO. This library was screened against apo MurD and MurE as part of the [FragmentScreening-XChem project](https://www.diamond.ac.uk/Instruments/Mx/Fragment-Screening.html).
+
+The calculated properties of the library are shown below.
 
 <img src="https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/testpng.png" alt="MURDfrags" width="800"/>
 
