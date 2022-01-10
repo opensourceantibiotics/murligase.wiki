@@ -24,6 +24,8 @@
 
 ### [[Enamine Kinase Inhibitors (MurD/MurE)]]
 
+### [[ZINC/Enamine Docking]]
+
 ## Fragment Hit to Lead Efforts
 
 ### [[MurD Round 1]]
