@@ -1,4 +1,3 @@
-## Pyrazolopyrimidines
 In 2014, work on a pyrazolopyrimidine scaffold targeting MurC was [reported]( http://doi.org/10.1021/cb500360c) by AstraZeneca. Lead optimization was undertaken and the compounds were docked into the ATP binding site of a homology model of _Pae_ MurC. Compounds in this series were found to be active against efflux-deficient mutants of _Pae_ and _Eco_, but not against wild type. MurC engagement was confirmed to be the mechanism of antibacterial activity.
 
 ![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/GA_ACSChemBiol_2014_2274-2282.PNG)
