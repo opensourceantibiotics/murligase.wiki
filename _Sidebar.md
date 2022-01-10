@@ -20,6 +20,8 @@
 
 ##### [[XChem EcMurE Atomwise library 1]]
 
+##### [[SPR with the Atomwise library]]
+
 ### [[Enamine Kinase Inhibitors (MurD/MurE)]]
 
 ## Fragment Hit to Lead Efforts
