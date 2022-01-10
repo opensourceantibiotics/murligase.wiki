@@ -134,3 +134,5 @@ However again this site is remote from the active site.The substrate is shown in
 ### The fragments
 
 You can now view the Cluster 6 and Cluster 15 fragments using [NGL viewer here](https://opensourceantibiotics.github.io/murligase/ngl/examples/MurDwebapp.html?script=interactive/MurE_ligand-viewer)
+
+You can view the structures of non-binders [here](https://github.com/opensourceantibiotics/murligase/wiki/MurE-Non-binders)
