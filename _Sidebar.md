@@ -32,6 +32,8 @@
 
 ### [[MurE Round 1]]
 
+### [[Dual Inhibitors]]
+
 ## Pyrazolopyrimidines
 
 ### [[Modification of Existing Inhibitors]]
