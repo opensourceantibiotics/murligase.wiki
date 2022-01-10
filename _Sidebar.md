@@ -34,6 +34,8 @@
 
 ### [[Modification of Existing Inhibitors]]
 
+### [[Crystallography]]
+
 ## Project Resources and Data
 
 ### [[CompChem Tools]]
