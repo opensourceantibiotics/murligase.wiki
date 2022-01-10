@@ -14,4 +14,12 @@ Project meeting minutes are below:
 
 [Apr. 13, 2021](https://github.com/opensourceantibiotics/murligase/wiki/Apr.-13,-2021)
 
+[Jun. 8, 2021](https://github.com/opensourceantibiotics/murligase/issues/44)
 
+[Jul. 6, 2021](https://github.com/opensourceantibiotics/murligase/issues/47)
+
+[Aug. 3, 2021](https://github.com/opensourceantibiotics/murligase/issues/49)
+
+[Oct. 5, 2021](https://github.com/opensourceantibiotics/murligase/issues/51)
+
+[Nov. 9, 2021](https://github.com/opensourceantibiotics/murligase/issues/54)
