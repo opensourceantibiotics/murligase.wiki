@@ -15,3 +15,5 @@ Other ligands close to the binding site include DMSO and ethylene glycol. These 
 Pocket binding comparisons:
 ![](https://github.com/opensourceantibiotics/murligase/blob/3153b3cbb6c29ac25a10364f0b85dd148952f422/WikiFiles/EcMurE_AW_Pocket_2.png)
 
+Discussion of XChem results: https://github.com/opensourceantibiotics/murligase/issues/52
+
