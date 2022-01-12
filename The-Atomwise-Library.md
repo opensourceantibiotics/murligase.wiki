@@ -4,5 +4,7 @@ Despite all parties agreeing to the open source methodology of the project, ther
 
 The compounds were [screened against EcMurE using the XChem platform](https://github.com/opensourceantibiotics/murligase/wiki/XChem-EcMurE-Atomwise-library-1) by Laura Diaz Saez in October 2021, identifying 8 binders. [Follow-up SPR was carried out by Laura in November 2021](https://github.com/opensourceantibiotics/murligase/issues/61) with the files posted [here](https://github.com/opensourceantibiotics/murligase/tree/master/Atomwise/2021%20Dec%20SPR%20Data). 
 
+![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/Atomwise_experiments.png)
+
 
 
