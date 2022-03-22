@@ -15,7 +15,7 @@ Compounds that showed >80% inhibition of MurD and passed the assay interference 
 
 ![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurD%20Round%201/MurD_MurE_Inhibition_Structures.png)
 
-Further experimental details may be found [here](https://github.com/opensourceantibiotics/murligase/blob/master/Fragment%20Evaluations/MurD_Results_5-7-2021.docx) and the raw percent inhibition data may be found [here](https://github.com/opensourceantibiotics/murligase/blob/master/Fragment%20Evaluations/MurD_Results_5-7-2021.xlsx). As discussed in the [July project meeting](https://github.com/opensourceantibiotics/murligase/issues/47), next steps are to perform a dose-reponse assay and investigate the binding mode of the most promising compounds.
+Further experimental details may be found [here](https://github.com/opensourceantibiotics/murligase/blob/master/Fragment%20Evaluations/Initial%20Compound%20Screen.docx) and the raw percent inhibition data may be found [here](https://github.com/opensourceantibiotics/murligase/blob/master/Fragment%20Evaluations/MurD_Results_5-7-2021.xlsx). As discussed in the [July project meeting](https://github.com/opensourceantibiotics/murligase/issues/47), next steps are to perform a dose-reponse assay and investigate the binding mode of the most promising compounds.
 
 ## Structures
 
