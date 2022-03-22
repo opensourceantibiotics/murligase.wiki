@@ -1,10 +1,13 @@
-## Exeperimental Design
+## Experimental Design
 
 Evaluation against MurD elaborated fragments was conducted by Becca Steventon (@Rebecca-Steventon) at University of Warwick.
 
 ![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurD%20Round%201/MurD_Experiments.PNG)
 
-Compounds were incubated with MurD at a final concentration 1mM at 37 deg. C for 10 minutes. The activity of MurD in the presence of compound was then determined. Percentage activity of MurD in the presence of compounds was plotted. All compounds were attempted to be reconstituted in 100% DMSO – compounds 779,784, 790,799, and 806 were unable to be reconstituted. Certain compounds were not plotted due to either too high activity rates or negative activity rates, which could have been caused by interference with the assay by the compound, or precipitation of the compound within the assay at 37 deg. C, or the compound increasing the activity of MurD.
+All compounds were attempted to be reconstituted in 100% DMSO - compounds 779, 784, 790, 799 and 806 were unable to be reconstituted.
+
+A stopped Pi release assay was used to determine the activity of MurD in the presence of fragments. The fragments were incubated with 100nM MurD at a final concentration of 1mM, in the presence of assay components, for 10 minutes at 37C. The activity of MurD was then determined. Percentage activity of MurD was then plotted. DMSO and ADPCP were used as control samples. 18 compound's had activities that fall outside the range of the graph either due to precipitation or interference with the assay system.
+
 
 ![](https://github.com/opensourceantibiotics/murligase/blob/master/WikiFiles/MurD%20Round%201/MurD_Inhibition.PNG)
 
