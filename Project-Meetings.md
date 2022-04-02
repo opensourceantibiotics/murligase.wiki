@@ -1,3 +1,5 @@
+Videos of Open Source Antibiotics meeting may be found at https://tinyurl.com/OSAmeets.
+
 Project meeting minutes are below: 
 
 #### Project-wide meetings
