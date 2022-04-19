@@ -10,7 +10,7 @@
 
 * **MurF ligase** or UDP-N-acetylmuramoyl-L-alanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase adds D-alanyl-D-alanine (**D-Ala-D-Ala**) to peptidoglycan stems and achieves UDP-MurNAc-L-Ala-D-Glu-mA2pm/L-Lys-D-Ala-D-Ala, also known as UDP-N-acetylmuramoyl:pentapeptide (**UMPP**).
 
-![MurFamily](https://user-images.githubusercontent.com/58538740/103627975-391d9380-4f36-11eb-84ed-cf5451067b2a.png)
+![Screenshot 2022-04-19 at 16 47 29](https://user-images.githubusercontent.com/91056178/164043759-2478ecc0-38d5-4bc2-b583-115041b80603.png)
 
 
 ## Structure and Mechanism of Enzymes
