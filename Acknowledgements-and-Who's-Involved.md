@@ -8,11 +8,8 @@ The mur ligase project was the first series in OSA. It originated from a discuss
 
 (Timeline of involvement of Chris Downson's group)
 
-As a reminder the Enamine compounds were selected as part of a joint collaboration between Becca Steventon as part of her PhD project and the mentorship I provided and help with while I was at the University of Cape Town’s H3D group lead by Professor Kelly Chibale.  While Becca and I did the virtual screening and compound selection, it was Frank von Delft’s group that provided the 16,000Gbp to purchase the 600 compounds. 
+In 2022, new hits were experimentally identified from a library of 600 compounds ordered from Enamine in 202X. The library was designed by Becca Steventona and Joe Eyermann while working in Kelly Chibale's lab at H3D, and purchased by Frank von Delft. The compounds [were evaluated by Adrian Lloyd](https://github.com/opensourceantibiotics/murligase/issues/76) in Chris Downson's laboratory at Warwick University. 
 
-In 2022, new hits were experimentally identified from a library of compounds ordered from Enamine in 202X. The library was designed and purchased by Joe Eyermann, Kelly Chibale and Frank von Delft. The compounds were evaluated by Adrian Lloyd in Chris Downson's laboratory at Warwick University. 
-
-I hope this makes sense to you – as it shows the multinational collaborative efforts that are supporting the mur ligase open source efforts.
 
 
 
