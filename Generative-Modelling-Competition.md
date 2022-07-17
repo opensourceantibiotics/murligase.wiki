@@ -1,0 +1,1 @@
+A competition is (July 2022) being run, described in [Issue 69](https://github.com/opensourceantibiotics/murligase/issues/69) (and in the entries from the participants) on the use of so-called ["generative methods"](https://www.sciencedirect.com/science/article/pii/S1359644621002531) in AI/ML.
