@@ -26,6 +26,8 @@
 
 ### [[ZINC/Enamine Docking]]
 
+### [[Generative Modelling Competition]]
+
 ## Fragment Hit to Lead Efforts
 
 ### [[MurD Round 1]]
