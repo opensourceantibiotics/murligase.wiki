@@ -28,6 +28,8 @@
 
 ### [[Generative Modelling Competition]]
 
+#### [[Generative Modelling Competition: SPR results]]
+
 ## Fragment Hit to Lead Efforts
 
 ### [[MurD Round 1]]
