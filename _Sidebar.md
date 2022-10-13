@@ -41,6 +41,7 @@
 ## Pyrazolopyrimidines
 
 ### [[Modification of Existing Inhibitors]]
+### [[SPR evaluation of WYH compounds]]
 
 ### [[Crystallography]]
 
