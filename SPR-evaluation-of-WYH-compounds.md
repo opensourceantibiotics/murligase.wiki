@@ -1,0 +1,17 @@
+Yuhang Wang synthesised compounds were tested for binding with PaMurC, PaMurD and PaMurE using SPR (Biacore T200).
+
+The experiments were run with a running buffer containing 20 mM HEPES pH 7.5, 200 mM NaCl, 10 mM MgCl2, and 5% DMSO. Proteins PaMurC/D/E were immobilised in an NTA sensor using His6-tagged proteins and amine coupling. For the dose response experiments, the starting compound concentrations were 500 uM (except 125 uM for WYH22-3-P). 
+
+This is a summary table of the results:
+
+nsb = none specific binding detected.
+(*) = There is nsb at higher concentrations. This value is likely to be overstimated.
+
+
+![](https://github.com/opensourceantibiotics/murligase/blob/0ced315e5982bc283f3a8b9eacb796abb86671d8/WikiFiles/WYH_compounds_SPR.png)
+
+
+The graphs can be downloaded here:
+[WYH_murC.docx](https://github.com/opensourceantibiotics/murligase/files/9778703/WYH_murC.docx)
+[WYH_murD.docx](https://github.com/opensourceantibiotics/murligase/files/9778740/WYH_murD.docx)
+[WYH_murE.docx](https://github.com/opensourceantibiotics/murligase/files/9778858/WYH_murE.docx)
