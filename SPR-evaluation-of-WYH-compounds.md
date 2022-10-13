@@ -12,6 +12,9 @@ nsb = none specific binding detected.
 
 ![](https://github.com/opensourceantibiotics/murligase/blob/0ced315e5982bc283f3a8b9eacb796abb86671d8/WikiFiles/WYH_compounds_SPR.png)
 
+For easier comparison, the structures are shown below:
+![all shipments to Warwick](https://user-images.githubusercontent.com/58538740/195694270-5f8cf630-fdca-44a0-8c22-060a8ade21d4.png)
+
 
 The graphs can be downloaded here:
 [WYH_murC.docx](https://github.com/opensourceantibiotics/murligase/files/9778703/WYH_murC.docx)
