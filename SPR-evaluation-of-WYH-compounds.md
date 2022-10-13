@@ -14,6 +14,8 @@ nsb = none specific binding detected.
 
 For easier comparison, the structures are shown below:
 ![all shipments to Warwick](https://user-images.githubusercontent.com/58538740/195694270-5f8cf630-fdca-44a0-8c22-060a8ade21d4.png)
+[Kinase Paper Link](https://pubs.rsc.org/en/content/articlelanding/2016/MD/C6MD00262E)
+[AZ Paper Link](https://pubs.acs.org/doi/abs/10.1021/cb500360c)
 
 
 The graphs can be downloaded here:
