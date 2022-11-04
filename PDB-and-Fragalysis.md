@@ -10,13 +10,15 @@ These are the PDB codes relevant to this project with a short description of the
 
 [6X9F](https://www.rcsb.org/structure/6X9F): _Pseudomonas aeruginosa_ MurC with AZ8074 (**AZcompound 1**)
 
-[8EGM](https://www.rcsb.org/structure/8EGM): _Pseudomonas aeruginosa_ MurC with AZ13644908 (**AZcompound 22**)
+[8EGM](https://www.rcsb.org/structure/8EGM): _Pseudomonas aeruginosa_ MurC with AZ-13644908 (**AZcompound 22**)
 
 [8EGN](https://www.rcsb.org/structure/8EGN): _Pseudomonas aeruginosa_ MurC with AZ-13643701 (**AZcompound 13**)
 
 [Upcoming PDB](https://github.com/opensourceantibiotics/murligase/issues/90): _Pseudomonas aeruginosa_ MurC with AZ-13644923 (**AZcompound 26**)
 
-_[Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)]_
+_**Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)_
+_**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
+
 
 
 **MurD:**
