@@ -4,11 +4,11 @@ These are the PDB codes relevant to this project with a short description of the
 
 **MurC:**
 
-[8DOF](https://www.rcsb.org/structure/8DOF): _Pseudomonas aeruginosa_ MurC with OSA_001044 (**AZcompound 4**, WYH9-2-P)
+[6X9F](https://www.rcsb.org/structure/6X9F): _Pseudomonas aeruginosa_ MurC with AZ8074 (**AZcompound 1**)
 
 [6X9N](https://www.rcsb.org/structure/6X9N): _Pseudomonas aeruginosa_ MurC with AZ5595 (**AZcompound 10**, WYH25-1-P, OSA_001071)
 
-[6X9F](https://www.rcsb.org/structure/6X9F): _Pseudomonas aeruginosa_ MurC with AZ8074 (**AZcompound 1**)
+[8DOF](https://www.rcsb.org/structure/8DOF): _Pseudomonas aeruginosa_ MurC with OSA_001044 (**AZcompound 4**, WYH9-2-P)
 
 [8EGM](https://www.rcsb.org/structure/8EGM): _Pseudomonas aeruginosa_ MurC with AZ-13644908 (**AZcompound 22**)
 
@@ -25,8 +25,11 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [3UAG](https://www.rcsb.org/structure/3UAG): _E. coli_ MurD with ADP + substrate  
 
-[8DP2](https://www.rcsb.org/structure/8DP2): _Pseudomonas aeruginosa_ MurD PAO1 with UMA
+[7SY9](https://www.rcsb.org/structure/7SY9): _Pseudomonas aeruginosa_ MurD PAO1
 
+[7TI7](https://www.rcsb.org/structure/7TI7): _Acinetobacter baumannii_ MurD AB5075-UW in complex with ADP
+
+[8DP2](https://www.rcsb.org/structure/8DP2): _Pseudomonas aeruginosa_ MurD PAO1 with UMA
 
 **MurE:**
 
