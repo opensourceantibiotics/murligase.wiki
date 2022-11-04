@@ -16,7 +16,7 @@ These are the PDB codes relevant to this project with a short description of the
 
 [Upcoming PDB](https://github.com/opensourceantibiotics/murligase/issues/90): _Pseudomonas aeruginosa_ MurC with AZ-13644923 (**AZcompound 26**)
 
-[Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)]
+_[Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)]_
 
 
 **MurD:**
