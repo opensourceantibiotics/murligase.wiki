@@ -25,6 +25,8 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [3UAG](https://www.rcsb.org/structure/3UAG): _E. coli_ MurD with ADP + substrate  
 
+[8DP2](https://www.rcsb.org/structure/8DP2): _Pseudomonas aeruginosa_ MurD PAO1 with UMA
+
 
 **MurE:**
 
