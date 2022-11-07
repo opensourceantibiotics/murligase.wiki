@@ -1,6 +1,6 @@
 **PDB Codes**
 
-These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound. Associated discussions in this Github repository can be found by searching on the PDB codes or the tag "structural biology".
+These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound. Associated discussions in this Github repository (e.g., [#67](https://github.com/opensourceantibiotics/murligase/issues/67)) can be found by searching on the PDB codes or the tag "structural biology".
 
 **MurC:**
 
