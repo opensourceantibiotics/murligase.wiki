@@ -29,6 +29,8 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [7TI7](https://www.rcsb.org/structure/7TI7): _Acinetobacter baumannii_ MurD AB5075-UW in complex with ADP
 
+[7U35](https://www.rcsb.org/structure/7U35): _Pseudomonas aeruginosa_ MurD PAO1 in complex with ADP
+
 [8DP2](https://www.rcsb.org/structure/8DP2): _Pseudomonas aeruginosa_ MurD PAO1 with UMA
 
 **MurE:**
