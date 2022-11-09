@@ -14,7 +14,7 @@ These are the PDB codes relevant to this project with a short description of the
 
 [8EGN](https://www.rcsb.org/structure/8EGN): _Pseudomonas aeruginosa_ MurC with AZ-13643701 (**AZcompound 13**)
 
-[8EWA](https://www.rcsb.org/structure/unreleased/8EWA): _Pseudomonas aeruginosa_ MurC with AZ-13644923 (**AZcompound 26**)
+[8EWA](https://www.rcsb.org/structure/8EWA): _Pseudomonas aeruginosa_ MurC with AZ-13644923 (**AZcompound 26**)
 
 _**Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)_
 _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
