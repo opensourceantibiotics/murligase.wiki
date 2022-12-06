@@ -7,8 +7,7 @@ Image from: Graphical abstract of the [2014 AZ paper]( http://doi.org/10.1021/cb
 Our current approach to this series is to modify **AZ5595** such that it meets the criteria for Gram-negative cell penetration as established by [Richter et al](https://doi.org/10.1038/nature22308). 
 
 @Yuhang-CADD has made some progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
-![Progress on AZ lead modifications](https://user-images.githubusercontent.com/58538740/206047942-5d1e1a54-8225-4be5-b3fa-05ff70aa9a29.png)
-
+![Progress on AZ lead modifications](https://user-images.githubusercontent.com/58538740/206048276-e104fdd1-ea2e-46e4-9e32-9eb785700343.png)
 
 
 Ongoing discussion may be found primarily at Issues [#31](https://github.com/opensourceantibiotics/murligase/issues/31), [#35](https://github.com/opensourceantibiotics/murligase/issues/35), [#36](https://github.com/opensourceantibiotics/murligase/issues/36), [#38](https://github.com/opensourceantibiotics/murligase/issues/38), [#46](https://github.com/opensourceantibiotics/murligase/issues/46), [#64](https://github.com/opensourceantibiotics/murligase/issues/64), [#65](https://github.com/opensourceantibiotics/murligase/issues/65), [#86](https://github.com/opensourceantibiotics/murligase/issues/86), [#88](https://github.com/opensourceantibiotics/murligase/issues/88), [#90](https://github.com/opensourceantibiotics/murligase/issues/90)as well as in [project meetings](https://github.com/opensourceantibiotics/murligase/wiki/Project-Meetings).
