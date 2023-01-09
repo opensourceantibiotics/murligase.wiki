@@ -42,6 +42,7 @@
 
 ### [[Modification of Existing Inhibitors]]
 ### [[SPR evaluation of WYH compounds]]
+### [[Microbiology evaluation of WYH compounds]]
 
 ### [[Crystallography]]
 
