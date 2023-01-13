@@ -9,6 +9,7 @@ Unfortunately, there was no antimicrobial activity observed in the Staph and E. 
 The results are given in ug/mL, I've also attached an excel sheet of the same results (if that's easier for you to view).
 Dr. Abby Henney only looked at the MBC results of compounds with MIC results.
 ![image](https://user-images.githubusercontent.com/58538740/211312215-dab713e2-ab26-43fb-b3aa-ca9fbdef6c2d.png)
+[Microbiology evaluation of WYH compounds.xlsx](https://github.com/opensourceantibiotics/murligase/files/10412139/Microbiology.evaluation.of.WYH.compounds.xlsx)
 
 In essence, there were some Antimicrobial activity in E. coli with deficient efflux pumps (tolC). 
 
