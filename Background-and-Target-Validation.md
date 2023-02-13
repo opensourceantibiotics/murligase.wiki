@@ -24,7 +24,7 @@ You can view and rotate the [3D structure of the enzyme here](https://opensource
 
 ## Literature Inhibitors
 
-* There is a recent review of known inhibitors [Mur Ligase Inhibitors as Anti-bacterials: A Comprehensive Review](https://doi.org/10.2174/1381612823666170214115048).
+* There is a recent review of known inhibitors [Mur Ligase Inhibitors as Anti-bacterials: A Comprehensive Review](https://doi.org/10.2174/1381612823666170214115048) and [another from Gobec et al in 2014](https://www.sciencedirect.com/science/article/abs/pii/S0045206814000224).
 
 * Novel pyrazolopyrimidine-based inhibitors of _Pseudomonas aeruginosa_ MurC  have been reported [CHEMBL3355659](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL3355659) derived from a high-throughput screening hit [DOI](http://dx.doi.org/10.1021/cb500360c). 
 
