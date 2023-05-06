@@ -41,9 +41,8 @@
 ## Pyrazolopyrimidines
 
 ### [[Modification of Existing Inhibitors]]
-### [[SPR Assay of WYH compounds]]
-### [[Enzymatic Assay of WYH compounds]]
-### [[Microbiology Assay of WYH compounds]]
+### [[SPR evaluation of WYH compounds]]
+### [[Microbiology evaluation of WYH compounds]]
 
 ### [[Crystallography]]
 
