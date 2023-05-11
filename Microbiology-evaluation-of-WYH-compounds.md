@@ -1,3 +1,5 @@
+Latest update posted on [Issue #96](https://github.com/opensourceantibiotics/murligase/issues/96)
+
 Yuhang Wang synthesised compounds were tested against S. aureus (ATCC 29213), E. coli (ATCC 25922), and E. coli TolC mutant.
 
 ![111111](https://user-images.githubusercontent.com/58538740/211312567-704e0bc1-604c-44b6-a10d-e2ff4b443285.png)
