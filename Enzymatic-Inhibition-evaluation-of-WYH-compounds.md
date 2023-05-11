@@ -1,1 +1,1 @@
-Latest update posted on Issue #96
+Latest update posted on [Issue #96](https://github.com/opensourceantibiotics/murligase/issues/96)
