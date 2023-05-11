@@ -21,4 +21,12 @@ Latest update posted on [Issue #96](https://github.com/opensourceantibiotics/mur
 ![image](https://github.com/opensourceantibiotics/murligase/assets/58538740/3258e18a-e16c-462f-a12b-32ed74fa9de4)
 [AZ analogues vs Mur ligases.docx](https://github.com/opensourceantibiotics/murligase/files/11452621/AZ.analogues.vs.Mur.ligases.docx)
 
+8DOF: Pseudomonas aeruginosa MurC with OSA_001044 (AZcompound 4, WYH9-2-P)
+Bar code: Compound W
+8EGM: Pseudomonas aeruginosa MurC with AZ-13644908 (AZcompound 22)
+Bar code: 1093342664 = AZ13644908-001
+8EGN: Pseudomonas aeruginosa MurC with AZ-13643701 (AZcompound 13)
+Bar code: 35324151 = AZ13643701 - 001
+8EWA: Pseudomonas aeruginosa MurC with AZ-13644923 (AZcompound 26)
+Bar code: 33072240 = AZ13644923-001
 
