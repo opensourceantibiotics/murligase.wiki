@@ -1,1 +1,1 @@
-See [PDB & Fraglysis](https://github.com/opensourceantibiotics/murligase/wiki/PDB-and-Fragalysis)
+See [PDB & Fragalysis](https://github.com/opensourceantibiotics/murligase/wiki/PDB-and-Fragalysis)
