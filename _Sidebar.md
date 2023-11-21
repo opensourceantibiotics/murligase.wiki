@@ -38,16 +38,16 @@
 
 ### [[Dual Inhibitors]]
 
-## AZ Efflux Series
 
-### [[Modification of Existing Inhibitors]]
-### [[SPR evaluation of WYH compounds]]
-### [[Microbiology evaluation of WYH compounds]]
+## Modification of AZ Inhibitors
+### AZ Efflux Series
 
-### [[Enzymatic Inhibition evaluation of WYH compounds]]
+#### [[Modification Rationales of Existing Inhibitors]]
+#### [[SPR evaluation of WYH compounds]]
+#### [[Microbiology evaluation of WYH compounds]]
+#### [[Enzymatic Inhibition evaluation of WYH compounds]]
 
-## AZ MultiTargeting Series
-
+### [[AZ MultiTargeting Series]]
 
 ### [[Crystallography]]
 
