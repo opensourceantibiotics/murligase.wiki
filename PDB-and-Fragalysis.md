@@ -33,6 +33,9 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [8DP2](https://www.rcsb.org/structure/8DP2): _Pseudomonas aeruginosa_ MurD PAO1 with UMA
 
+[XXXX in progress](Scott Protein Structure and X-Ray Crystallography Laboratory
+University of Kansas): _Pseudomonas aeruginosa_ MurC with OSA_001044 (**AZcompound 4**, WYH9-2-P)
+
 **MurE:**
 
 [1E8C](https://www.rcsb.org/structure/1e8c): _E. coli_ MurE with substrate 
