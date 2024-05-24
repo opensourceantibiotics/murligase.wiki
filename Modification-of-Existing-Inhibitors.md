@@ -1,4 +1,3 @@
-@Yuhang-CADD's summary on where we are at:
 ![Screenshot 2024-05-24 at 21 46 10](https://github.com/opensourceantibiotics/murligase/assets/58538740/35cfa6d8-e785-4397-8a26-9dab846b0533)
 
 
