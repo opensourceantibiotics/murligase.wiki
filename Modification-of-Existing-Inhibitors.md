@@ -18,7 +18,12 @@ Considering Mur ligases share a highly conserved active site across enzyme types
 [Ref 4] https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12758
 
 
-@Yuhang-CADD has made some progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
+@Yuhang-CADD's summary on where we are at:
+![Screenshot 2024-05-24 at 21 46 10](https://github.com/opensourceantibiotics/murligase/assets/58538740/35cfa6d8-e785-4397-8a26-9dab846b0533)
+
+
+
+@Yuhang-CADD's progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
 ![Progress on AZ lead modifications](https://user-images.githubusercontent.com/58538740/206048276-e104fdd1-ea2e-46e4-9e32-9eb785700343.png)
 
 
