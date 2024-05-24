@@ -16,7 +16,14 @@ Initially, we brought in the eNRTy rules from Hergenrother’s team: replacing t
 
 [Ref 3] https://pubs.acs.org/doi/full/10.1021/acsinfecdis.0c00715
 
-Considering Mur ligases share a highly conserved active site across enzyme types and bacterial species, further multi-targeting modifications (bioisostere replacement, ligand growing, and scaffold hopping) were implemented in hope of obtaining better binding interactions (especially targeting the active site helix which originally binds the ADP phosphate group) and improved binding pocket compatibility (reduce the potential steric clashes with Mur ligase C-terminus).
+
+
+![image](https://github.com/opensourceantibiotics/murligase/assets/58538740/567cab47-58c7-4899-bc73-60d45f05d429)
+
+
+
+
+Additionally, considering Mur ligases share a highly conserved active site across enzyme types and bacterial species (also proven by [latest crystallography data](https://github.com/opensourceantibiotics/murligase/wiki/PDB-and-Fragalysis) , further multi-targeting modifications (bioisostere replacement, ligand growing, and scaffold hopping) were implemented in hope of obtaining better binding interactions (especially targeting the active site helix which originally binds the ADP phosphate group) and improved binding pocket compatibility (reduce the potential steric clashes with Mur ligase C-terminus).
 
 [Ref 4] https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12758
 
