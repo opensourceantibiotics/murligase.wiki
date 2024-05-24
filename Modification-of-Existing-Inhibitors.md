@@ -18,14 +18,16 @@ Initially, we brought in the eNRTy rules from Hergenrother’s team: replacing t
 
 
 
-![image](https://github.com/opensourceantibiotics/murligase/assets/58538740/567cab47-58c7-4899-bc73-60d45f05d429)
-
-
-
-
-Additionally, considering Mur ligases share a highly conserved active site across enzyme types and bacterial species (also proven by [latest crystallography data](https://github.com/opensourceantibiotics/murligase/wiki/PDB-and-Fragalysis) , further multi-targeting modifications (bioisostere replacement, ligand growing, and scaffold hopping) were implemented in hope of obtaining better binding interactions (especially targeting the active site helix which originally binds the ADP phosphate group) and improved binding pocket compatibility (reduce the potential steric clashes with Mur ligase C-terminus).
+Additionally, considering Mur ligases share a highly conserved active site across enzyme types and bacterial species (also proven by [latest crystallography data](https://github.com/opensourceantibiotics/murligase/wiki/PDB-and-Fragalysis), see the following overlaying figures), further multi-targeting modifications (bioisostere replacement, ligand growing, and scaffold hopping) were implemented in hope of obtaining better binding interactions (especially targeting the active site helix which originally binds the ADP phosphate group) and improved binding pocket compatibility (reduce the potential steric clashes with Mur ligase C-terminus).
 
 [Ref 4] https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12758
+
+![Screenshot 2024-05-24 at 21 56 58](https://github.com/opensourceantibiotics/murligase/assets/58538740/b37f132e-2eda-4819-9e23-e8146490deff)
+Consistency in key interactions between AZ5595 and its derivatives with Mur ligase ATP binding site residue ASN. (a) Overlay of different Mur ligase crystal structures of different species (Pae MurC 8DOF (yellow), 6X9F (pink), 6X9N (blue), Pae MurD 7U35 (white), Eco MurD 3UAG (green), Eco MurE 7B53 (magenta) with AZ inhibitors (OSA_001044, AZ8074, AZ5595) in the ATP binding pocket, among which the residue ASN remains conserved in its binding position across different Mur ligases from different origins. (b) 2D illustration of the consistency of the binding mode.
+
+
+![Screenshot 2024-05-24 at 21 58 09](https://github.com/opensourceantibiotics/murligase/assets/58538740/57ddedc4-6642-4fb4-a9f6-58bf0f46716a)
+Structural overlay of ATP binding site from different Murs and 2D illustration of their binding mode with ADP. (a) Overlay of A. baumannii, E. coli, and P. aeruginosa MurC–F ligase crystal structures with ADP bound. The target helices are indicated by the yellow box. (b) A 2D illustration of the Pae MurD ADP binding mode (PDBID 7U35).
 
 
 
