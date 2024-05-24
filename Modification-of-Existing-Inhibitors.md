@@ -1,3 +1,7 @@
+@Yuhang-CADD's summary on where we are at:
+![Screenshot 2024-05-24 at 21 46 10](https://github.com/opensourceantibiotics/murligase/assets/58538740/35cfa6d8-e785-4397-8a26-9dab846b0533)
+
+
 OSA Series 1 project was focused on structural modifications of a potent MurC inhibitor AZ5595, developed by AstraZeneca through a lead modification campaign. Despite having single digit nanomolar activities against Eco and Pae MurC, it suffered from permeability issues and bacterial efflux mechanisms, and thereby failed to translate such potency to antibacterial activity against wild-types.
 
 [Ref1] https://pubs.acs.org/doi/10.1021/cb500360c
@@ -17,9 +21,6 @@ Considering Mur ligases share a highly conserved active site across enzyme types
 
 [Ref 4] https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12758
 
-
-@Yuhang-CADD's summary on where we are at:
-![Screenshot 2024-05-24 at 21 46 10](https://github.com/opensourceantibiotics/murligase/assets/58538740/35cfa6d8-e785-4397-8a26-9dab846b0533)
 
 
 
