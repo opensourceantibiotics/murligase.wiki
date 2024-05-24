@@ -24,14 +24,12 @@ Additionally, considering Mur ligases share a highly conserved active site acros
 
 ![Screenshot 2024-05-24 at 21 56 58](https://github.com/opensourceantibiotics/murligase/assets/58538740/b37f132e-2eda-4819-9e23-e8146490deff)
 
-Consistency in key interactions between AZ5595 and its derivatives with Mur ligase ATP binding site residue ASN. (a) Overlay of different Mur ligase crystal structures of different species (Pae MurC 8DOF (yellow), 6X9F (pink), 6X9N (blue), Pae MurD 7U35 (white), Eco MurD 3UAG (green), Eco MurE 7B53 (magenta) with AZ inhibitors (OSA_001044, AZ8074, AZ5595) in the ATP binding pocket, among which the residue ASN remains conserved in its binding position across different Mur ligases from different origins. (b) 2D illustration of the consistency of the binding mode.
+An overlay of different species of MurC crystal structures (Pae MurC 8DOF (yellow), 6X9F (pink), 6X9N (blue), Pae MurD 7U35 (white), Eco MurD 3UAG (green), Eco MurE 7B53 (magenta) with different AZ inhibitors (OSA_001044, AZ8074, AZ5595) in the ATP binding pocket, among which the residue ASN remains conserved in its binding position across different Mur ligases from different origins. 
 
 
 ![Screenshot 2024-05-24 at 21 58 09](https://github.com/opensourceantibiotics/murligase/assets/58538740/57ddedc4-6642-4fb4-a9f6-58bf0f46716a)
 
-Structural overlay of ATP binding site from different Murs and 2D illustration of their binding mode with ADP. (a) Overlay of A. baumannii, E. coli, and P. aeruginosa MurC–F ligase crystal structures with ADP bound. The target helices are indicated by the yellow box. (b) A 2D illustration of the Pae MurD ADP binding mode (PDBID 7U35).
-
-
+A structural overlay of ATP binding site from different Murs (A. baumannii, E. coli, and P. aeruginosa MurC–F ligase crystal structures with ADP bound) and a 2D illustration of their binding mode with ADP (with Pae MurD (PDB 7U35) as an example). The target helices are indicated by the yellow box. 
 
 
 @Yuhang-CADD's progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
