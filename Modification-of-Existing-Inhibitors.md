@@ -33,6 +33,6 @@ A structural overlay of ATP binding site from different Murs (A. baumannii, E. c
 
 
 @Yuhang-CADD's progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
-![Progress on AZ lead modifications](https://user-images.githubusercontent.com/58538740/206048276-e104fdd1-ea2e-46e4-9e32-9eb785700343.png)
+
 
 Latest collection of AZ series biodata: [Find here](https://docs.google.com/spreadsheets/d/1LPFFPpNr6e6BsTX1GKkTgr84WCbT3ZSG47DjbhU2kxI/edit#gid=0)
