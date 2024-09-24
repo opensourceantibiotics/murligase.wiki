@@ -6,3 +6,6 @@ GBD 2021 Antimicrobial Resistance Collaborators on analysis of global AMR burden
 
 https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01867-1/fulltext
 
+Achieving sustainable access to antibiotics is more than just a last mile challenge
+
+https://www.nature.com/articles/s41579-024-01083-5
