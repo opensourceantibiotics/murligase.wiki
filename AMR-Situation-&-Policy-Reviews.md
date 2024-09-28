@@ -1,5 +1,5 @@
 ## 2022
-
+Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis
 https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)02724-0/fulltext
 
 ## 2023
@@ -20,3 +20,6 @@ https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01867-1/fullt
 Achieving sustainable access to antibiotics is more than just a last mile challenge
 
 https://www.nature.com/articles/s41579-024-01083-5
+
+GRAM study latest update and summary:
+https://www.tropicalmedicine.ox.ac.uk/gram/news/antibiotic-resistance-has-claimed-at-least-one-million-lives-each-year-since-1990-gram
