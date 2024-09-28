@@ -1,3 +1,14 @@
+## 2022
+
+https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)02724-0/fulltext
+
+## 2023
+
+
+## 2024:
+WHO bacterial priority pathogens list, 2024: Bacterial pathogens of public health importance to guide research, development and strategies to prevent and control antimicrobial resistance
+https://www.who.int/publications/i/item/9789240093461
+
 Laura Piddock on Advancing global antibiotic research, development and access
 
 https://www.nature.com/articles/s41591-024-03218-w
