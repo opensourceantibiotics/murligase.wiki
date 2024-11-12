@@ -19,3 +19,24 @@ Some of the potential next steps were suggested as follows:
 1. MICs and MBCs in Pseudomonas aeruginosa TolC strains
 2. Re-screen E. coli with efflux pump inhibitors
 3. Resistance work 
+
+
+
+
+Recent update from Laura:
+
+<head></head><p class="MsoNormal" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin: 0cm; font-size: 11pt; font-family: Aptos, sans-serif; caret-color: rgb(33, 33, 33); color: rgb(33, 33, 33);">We tested these compounds for MICs in September, but I don’t think the results were shared with you.</p><p class="MsoNormal" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin: 0cm; font-size: 11pt; font-family: Aptos, sans-serif; caret-color: rgb(33, 33, 33); color: rgb(33, 33, 33);"> </p>
+  | E.coli TolC | P.aeruginosa PAO1 | K.pneumoniae 13882 | S.aureus 29213 | P.mirabilis 432002 | A.baumannii 6113 | E.coli 25922 | E.coli k12
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Compound ID | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL)
+WYH85-2-P | >64 (lower growth at 64) | >64 | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64
+WYH86-X-P | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64 | >64 | >64
+WYH88-X-P | 8 | >64 | >64 (lower growth at 64) | 32 (one well difference to previous likely due to higher MacFarland) | >64 | >64 | >64 (Lower turbidity at 64 and 32) | >64 (Lower turbidity at 64 and 32)
+WYH_TR1-4-P | >64 | >64 | >64 | >64 | >64 | >64 | >64 | >64
+WYH_TR1-4-BP | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64 | >64 | >64
+WYH_TR1-5-P | >64 | >64 | >64 | >64 | >64 | >64 | >64 | >64
+AMP | 1 | - | - | - | 0.5 | - | 2 | 2
+MERO | - | - | - | <0.125 | - | - | - | -
+CIPRO | - | 0.5 | <0.125 | - | - | 0.5 | - | -
+
+<p class="MsoNormal" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin: 0cm; font-size: 11pt; font-family: Aptos, sans-serif; caret-color: rgb(33, 33, 33); color: rgb(33, 33, 33);"></p><p class="MsoNormal" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin: 0cm; font-size: 11pt; font-family: Aptos, sans-serif; caret-color: rgb(33, 33, 33); color: rgb(33, 33, 33);"> </p>
