@@ -25,17 +25,5 @@ Some of the potential next steps were suggested as follows:
 
 Recent update from Laura:
 
-<head></head>
-  | E.coli TolC | P.aeruginosa PAO1 | K.pneumoniae 13882 | S.aureus 29213 | P.mirabilis 432002 | A.baumannii 6113 | E.coli 25922 | E.coli k12
--- | -- | -- | -- | -- | -- | -- | -- | --
-Compound ID | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL) | MIC (ug/mL)
-WYH85-2-P | >64 (lower growth at 64) | >64 | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64
-WYH86-X-P | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64 | >64 | >64
-WYH88-X-P | 8 | >64 | >64 (lower growth at 64) | 32 (one well difference to previous likely due to higher MacFarland) | >64 | >64 | >64 (Lower turbidity at 64 and 32) | >64 (Lower turbidity at 64 and 32)
-WYH_TR1-4-P | >64 | >64 | >64 | >64 | >64 | >64 | >64 | >64
-WYH_TR1-4-BP | >64 (lower growth at 64) | >64 | >64 | >64 | >64 | >64 | >64 | >64
-WYH_TR1-5-P | >64 | >64 | >64 | >64 | >64 | >64 | >64 | >64
-AMP | 1 | - | - | - | 0.5 | - | 2 | 2
-MERO | - | - | - | <0.125 | - | - | - | -
-CIPRO | - | 0.5 | <0.125 | - | - | 0.5 | - | -
+<img width="1206" alt="Screenshot 2024-11-12 at 13 28 27" src="https://github.com/user-attachments/assets/206abb8b-d1d6-4c74-a044-2874f09cbcee">
 
