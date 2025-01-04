@@ -49,22 +49,6 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [1EEH](https://www.rcsb.org/structure/1EEH): _E. coli_ MurD with UMA ([Closed Structure](https://www.sciencedirect.com/science/article/pii/S0022283600939949?via%3Dihub))
 
-[2JFF](https://www.rcsb.org/structure/2JFF): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor](https://www.sciencedirect.com/science/article/pii/S0022283607005402?via%3Dihub)
-
-[2JFH](https://www.rcsb.org/structure/2JFH): _E. coli_ MurD with [L-Glu containing sulfonamide inhibitor](https://www.sciencedirect.com/science/article/pii/S0022283607005402?via%3Dihub)
-
-[2UUO](https://www.rcsb.org/structure/2UUO): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor LK3](https://pubs.acs.org/doi/10.1021/jm800762u)
-
-[2UUP](https://www.rcsb.org/structure/2UUP): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor LK4](https://pubs.acs.org/doi/10.1021/jm800762u)
-
-[2VTD](https://www.rcsb.org/structure/2VTD): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor LKM](https://pubs.acs.org/doi/10.1021/jm800762u)
-
-[2VTE](https://www.rcsb.org/structure/2VTE): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor IK4](https://pubs.acs.org/doi/10.1021/jm800762u)
-
-[2Y67](https://www.rcsb.org/structure/2Y67): _E. coli K12_ MurD with [5-Benzylidenethiazolidine-4-one Inhibitors N21](https://doi.org/10.1016/j.ejmech.2011.09.017)
-
-[2X5O](https://www.rcsb.org/structure/2X5O): _E. coli K12_ MurD with [5-Benzylidenerhodanine- and 5-Benzylidene- thiazolidine-2,4-dione Inhibitors VSV](https://doi.org/10.1021/jm100285g)
-
 [2UAG](https://www.rcsb.org/structure/2UAG): _E. coli_ MurD with ADP + UMA
 
 [3UAG](https://www.rcsb.org/structure/3UAG): _E. coli_ MurD with ADP + UMA 
@@ -83,6 +67,7 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [XXXX in progress](Scott Protein Structure and X-Ray Crystallography Laboratory
 University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompound 4**, WYH9-2-P)
+
 
 **MurE:**
 
