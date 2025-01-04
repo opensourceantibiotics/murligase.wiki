@@ -4,11 +4,11 @@ These are the PDB codes relevant to this project with a short description of the
 
 **MurC:**
 
-[1J6U](https://www.rcsb.org/structure/1J6U): _Thermotoga maritima_ MurC, Apo
-
 [1GQQ](https://www.rcsb.org/structure/1GQQ): _Haemophilus influenzae_ MurC, Apo
 
 [1GQY](https://www.rcsb.org/structure/1GQY): _Haemophilus influenzae_ MurC with AMPPCP
+
+[1P31](https://www.rcsb.org/structure/1P31): _Haemophilus influenzae_ MurC
 
 [1P3D](https://www.rcsb.org/structure/1P3D): _Haemophilus influenzae_ MurC with UMA and ANP
 
@@ -62,6 +62,8 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 [2VTE](https://www.rcsb.org/structure/2VTE): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor IK4](https://pubs.acs.org/doi/10.1021/jm800762u)
 
 [2Y67](https://www.rcsb.org/structure/2Y67): _E. coli K12_ MurD with [5-Benzylidenethiazolidine-4-one Inhibitors N21](https://doi.org/10.1016/j.ejmech.2011.09.017)
+
+[2X5O](https://www.rcsb.org/structure/2X5O): _E. coli K12_ MurD with [5-Benzylidenerhodanine- and 5-Benzylidene- thiazolidine-2,4-dione Inhibitors VSV](https://doi.org/10.1021/jm100285g)
 
 [2UAG](https://www.rcsb.org/structure/2UAG): _E. coli_ MurD with ADP + UMA
 
