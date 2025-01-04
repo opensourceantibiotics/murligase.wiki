@@ -1,8 +1,8 @@
-### PDB Codes
+## PDB Codes
 
 These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound. Associated discussions in this Github repository (e.g., [#67](https://github.com/opensourceantibiotics/murligase/issues/67)) can be found by searching on the PDB codes or the tag "structural biology".
 
-**MurC:**
+### **MurC:**
 
 [1GQQ](https://www.rcsb.org/structure/1GQQ): _Haemophilus influenzae_ MurC, Apo
 
@@ -43,7 +43,7 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 
 
-**MurD:**
+### **MurD:**
 
 [1E0D](https://www.rcsb.org/structure/1E0D): _E. coli_ MurD ([Open Structure](https://www.sciencedirect.com/science/article/pii/S0022283600939949?via%3Dihub))
 
@@ -69,7 +69,7 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompound 4**, WYH9-2-P)
 
 
-**MurE:**
+### **MurE:**
 
 [1E8C](https://www.rcsb.org/structure/1e8c): _E. coli_ MurE with substrate UAG
 
@@ -109,11 +109,11 @@ University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompou
 
 
 
-**PDB Files**
+### **PDB Files**
 
 The PDB files of original hits bound to MurD and MurE are [available to download](https://github.com/opensourceantibiotics/murligase/tree/master/WikiFiles/PDBfiles).
 
-### Diamond fragalysis pages
+## Diamond fragalysis pages
 
 MurD: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD
 
@@ -124,7 +124,7 @@ MurE: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECOLI  (s
 Other views of the targets with fragments bound can be found embedded in the wiki pages ([MurD](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurD-fragment-screen) and [MurE](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurE-fragment-screen))
 
 
-### Other Published Xstals with Binders:
+## Other Published Xstals with Binders:
 
 [2JFF](https://www.rcsb.org/structure/2JFF): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor](https://www.sciencedirect.com/science/article/pii/S0022283607005402?via%3Dihub)
 
