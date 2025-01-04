@@ -124,7 +124,8 @@ MurE: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MUREECOLI  (s
 Other views of the targets with fragments bound can be found embedded in the wiki pages ([MurD](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurD-fragment-screen) and [MurE](https://github.com/opensourceantibiotics/murligase/wiki/Initial-MurE-fragment-screen))
 
 
-Other Published Xstals with Binders:
+### Other Published Xstals with Binders:
+
 [2JFF](https://www.rcsb.org/structure/2JFF): _E. coli_ MurD with [D-Glu containing sulfonamide inhibitor](https://www.sciencedirect.com/science/article/pii/S0022283607005402?via%3Dihub)
 
 [2JFH](https://www.rcsb.org/structure/2JFH): _E. coli_ MurD with [L-Glu containing sulfonamide inhibitor](https://www.sciencedirect.com/science/article/pii/S0022283607005402?via%3Dihub)
