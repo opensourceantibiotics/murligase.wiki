@@ -3,11 +3,28 @@
 These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound. Associated discussions in this Github repository (e.g., [#67](https://github.com/opensourceantibiotics/murligase/issues/67)) can be found by searching on the PDB codes or the tag "structural biology".
 
 **MurC:**
+
+[1J6U](https://www.rcsb.org/structure/1J6U): _Thermotoga maritima_ MurC, Apo
+
+[1GQQ](https://www.rcsb.org/structure/1GQQ): _Haemophilus influenzae_ MurC, Apo
+
+[1GQY](https://www.rcsb.org/structure/1GQY): _Haemophilus influenzae_ MurC with AMPPCP
+
 [1P3D](https://www.rcsb.org/structure/1P3D): _Haemophilus influenzae_ MurC with UMA and ANP
+
+[2F00](https://www.rcsb.org/structure/2F00): _Escherichia coli_ MurC
+
+[4HV4](https://www.rcsb.org/structure/4HV4): _Yersinia pestis CO92_ MurC with AMP
+
+[6CAU](https://www.rcsb.org/structure/6CAU): _Acinetobacter baumannii AB5075-UW_ with AMPPNP
 
 [6X9F](https://www.rcsb.org/structure/6X9F): _Pseudomonas aeruginosa_ MurC with AZ8074 (**AZcompound 1**)
 
 [6X9N](https://www.rcsb.org/structure/6X9N): _Pseudomonas aeruginosa_ MurC with AZ5595 (**AZcompound 10**, WYH25-1-P, OSA_001071)
+
+[7BVA](https://www.rcsb.org/structure/7BVA): _Mycobacterium bovis_ MurC 
+
+[7BVB](https://www.rcsb.org/structure/7BVB): _Mycobacterium bovis_ MurC with UDP-GlcNAc
 
 [8DOF](https://www.rcsb.org/structure/8DOF): _Pseudomonas aeruginosa_ MurC with OSA_001044 (**AZcompound 4**, WYH9-2-P)
 
@@ -16,6 +33,10 @@ These are the PDB codes relevant to this project with a short description of the
 [8EGN](https://www.rcsb.org/structure/8EGN): _Pseudomonas aeruginosa_ MurC with AZ-13643701 (**AZcompound 13**)
 
 [8EWA](https://www.rcsb.org/structure/8EWA): _Pseudomonas aeruginosa_ MurC with AZ-13644923 (**AZcompound 26**)
+
+[9D9K](https://www.rcsb.org/structure/9D9K): _Pseudomonas aeruginosa PAO1_ MurC with Inhibitor M17
+
+[9D9M](https://www.rcsb.org/structure/9D9M): _Pseudomonas aeruginosa PAO1_ MurC with Sulfate
 
 _**Compounds with "**AZcompound xx** numbering" can be found in the [Hameed Paper](https://pubs.acs.org/doi/10.1021/cb500360c)_
 _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
