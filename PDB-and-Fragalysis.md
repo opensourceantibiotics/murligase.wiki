@@ -1,4 +1,4 @@
-**PDB Codes**
+### PDB Codes
 
 These are the PDB codes relevant to this project with a short description of the organism, enzyme, and any ligands bound. Associated discussions in this Github repository (e.g., [#67](https://github.com/opensourceantibiotics/murligase/issues/67)) can be found by searching on the PDB codes or the tag "structural biology".
 
@@ -113,7 +113,7 @@ University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompou
 
 The PDB files of original hits bound to MurD and MurE are [available to download](https://github.com/opensourceantibiotics/murligase/tree/master/WikiFiles/PDBfiles).
 
-**Diamond fragalysis pages**
+### Diamond fragalysis pages
 
 MurD: https://fragalysis.diamond.ac.uk/viewer/react/preview/target/MURD
 
