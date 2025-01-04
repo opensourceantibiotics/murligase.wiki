@@ -57,6 +57,8 @@ _**Compounds with "**AZ-xxxxxx** numbering is a internal numbering_
 
 [5A5E](https://www.rcsb.org/structure/5A5E): _E. coli K12_ MurD 
 
+[5A5F](https://www.rcsb.org/structure/5A5F): _E. coli K12_ MurD with ADP + UMA
+
 [7SY9](https://www.rcsb.org/structure/7SY9): _Pseudomonas aeruginosa_ MurD PAO1
 
 [7TI7](https://www.rcsb.org/structure/7TI7): _Acinetobacter baumannii_ MurD AB5075-UW in complex with ADP
@@ -107,6 +109,32 @@ University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompou
 
 [7B6P](https://www.rcsb.org/structure/7B6P): E.coli MurE C269S C340S C450S mutant in complex with Elman's reagent
 
+[7D27](https://www.rcsb.org/structure/7D27): _Acinetobacter baumannii_ MurE, Apo, [Open Conformation](https://doi.org/10.1002/1873-3468.14007) 
+
+[4ZIY](https://www.rcsb.org/structure/4ZIY): _Acinetobacter baumannii_ MurE with ANP
+
+[8G6P](https://www.rcsb.org/structure/8G6P): _Mycolicibacterium thermoresistibile_ with ADP and 2,6-Diaminopimelic acid
+
+[2WTZ](https://www.rcsb.org/structure/2WTZ): Mycobacterium Tuberculosis MurE with UAG
+
+[2XJA](https://www.rcsb.org/structure/2XJA):  Mycobacterium Tuberculosis MurE with ADP + UAG
+
+
+
+
+
+
+### **MurF:**
+
+[4CVK](https://www.rcsb.org/structure/4CVK): Pae PAO1 MurF with UDP-MurNAc-tripeptide (mDAP)
+
+[4CVM](https://www.rcsb.org/structure/4CVM): Pae PAO1 MurF with AMP-PNP and UDP-MurNAc-tripeptide (mDAP)
+
+[4QF5](https://www.rcsb.org/structure/4QF5): Acinetobacter baumannii with ATP
+
+[4QDI](https://www.rcsb.org/structure/4QDI): Acinetobacter baumannii with ATP + UDP
+
+
 
 
 ### **PDB Files**
@@ -141,3 +169,7 @@ Other views of the targets with fragments bound can be found embedded in the wik
 [2Y67](https://www.rcsb.org/structure/2Y67): _E. coli K12_ MurD with [5-Benzylidenethiazolidine-4-one Inhibitors N21](https://doi.org/10.1016/j.ejmech.2011.09.017)
 
 [2X5O](https://www.rcsb.org/structure/2X5O): _E. coli K12_ MurD with [5-Benzylidenerhodanine- and 5-Benzylidene- thiazolidine-2,4-dione Inhibitors VSV](https://doi.org/10.1021/jm100285g)
+
+[3ZM5](https://www.rcsb.org/structure/3ZM5): _Streptococcus pneumoniae R6_ MurF with CYANOTHIOPHENE INHIBITOR IGM
+
+[3ZM6](https://www.rcsb.org/structure/3ZM6): _Streptococcus pneumoniae R6_ MurF with CYANOTHIOPHENE INHIBITOR 2GN
