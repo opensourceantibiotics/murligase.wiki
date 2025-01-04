@@ -42,7 +42,7 @@ University of Kansas): _Pseudomonas aeruginosa_ MurD with OSA_001044 (**AZcompou
 
 [2XJA](https://www.rcsb.org/structure/2xja) : _M. tuburculosis_ MurE with ADP + substrate
 
-[7B53](https://www.rcsb.org/structure/7B53): MurE from E.coli 
+[7B53](https://www.rcsb.org/structure/7B53): MurE from E.coli, Apo
 
 [7B60](https://www.rcsb.org/structure/7B60): MurE from E.coli in complex with Z1269139261
 
