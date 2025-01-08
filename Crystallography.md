@@ -21,9 +21,6 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [8EWA](https://www.rcsb.org/structure/8EWA)     | _Pseudomonas aeruginosa_        | MurC               | With AZ-13644923 (AZcompound 26)                                                                                             |
 | [9D9K](https://www.rcsb.org/structure/9D9K)     | _Pseudomonas aeruginosa PAO1_   | MurC               | With Inhibitor M17                                                                                                          |
 | [9D9M](https://www.rcsb.org/structure/9D9M)     | _Pseudomonas aeruginosa PAO1_   | MurC               | With Sulfate                                                                                                               |
-
-| **PDB Code** | **Organism**                     | **Enzyme**          | **Ligand/Notes**                                                                                                            |
-|--------------|----------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------|
 | [1E0D](https://www.rcsb.org/structure/1E0D)     | _E. coli_                       | MurD               | Open Structure                                                                                                              |
 | [1EEH](https://www.rcsb.org/structure/1EEH)     | _E. coli_                       | MurD               | With UMA (Closed Structure)                                                                                                  |
 | [2UAG](https://www.rcsb.org/structure/2UAG)     | _E. coli_                       | MurD               | With ADP + UMA                                                                                                              |
@@ -35,9 +32,6 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [7TI7](https://www.rcsb.org/structure/7TI7)     | _Acinetobacter baumannii_       | MurD AB5075-UW     | In complex with ADP                                                                                                         |
 | [7U35](https://www.rcsb.org/structure/7U35)     | _Pseudomonas aeruginosa_        | MurD PAO1          | In complex with ADP                                                                                                         |
 | [8DP2](https://www.rcsb.org/structure/8DP2)     | _Pseudomonas aeruginosa_        | MurD PAO1          | With UMA                                                                                                                    |
-
-| **PDB Code** | **Organism**                     | **Enzyme**          | **Ligand/Notes**                                                                                                            |
-|--------------|----------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------|
 | [2JFF](https://www.rcsb.org/structure/2JFF)     | _E. coli_                       | MurD               | With D-Glu containing sulfonamide inhibitor                                                                                   |
 | [2JFH](https://www.rcsb.org/structure/2JFH)     | _E. coli_                       | MurD               | With L-Glu containing sulfonamide inhibitor                                                                                   |
 | [2UUO](https://www.rcsb.org/structure/2UUO)     | _E. coli_                       | MurD               | With D-Glu containing sulfonamide inhibitor LK3                                                                               |
@@ -46,9 +40,6 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [2VTE](https://www.rcsb.org/structure/2VTE)     | _E. coli_                       | MurD               | With D-Glu containing sulfonamide inhibitor IK4                                                                               |
 | [2Y67](https://www.rcsb.org/structure/2Y67)     | _E. coli K12_                   | MurD               | With 5-Benzylidenethiazolidine-4-one Inhibitors N21                                                                            |
 | [2X5O](https://www.rcsb.org/structure/2X5O)     | _E. coli K12_                   | MurD               | With 5-Benzylidenerhodanine- and 5-Benzylidene-thiazolidine-2,4-dione Inhibitors VSV                                           |
-
-| **PDB Code** | **Organism**                        | **Enzyme**          | **Ligand/Notes**                                                                                                            |
-|--------------|-------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------|
 | [1E8C](https://www.rcsb.org/structure/1E8C)     | _E. coli_                       | MurE               | With substrate UAG                                                                                                          |
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + substrate                                                                                                         |
 | [7B53](https://www.rcsb.org/structure/7B53)     | _E. coli_                       | MurE               | Apo                                                                                                                        |
@@ -72,9 +63,6 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [8G6P](https://www.rcsb.org/structure/8G6P)     | _Mycolicibacterium thermoresistibile_ | MurE               | With ADP and 2,6-Diaminopimelic acid                                                                                         |
 | [2WTZ](https://www.rcsb.org/structure/2WTZ)     | _Mycobacterium tuberculosis_     | MurE               | With UAG                                                                                                                    |
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + UAG                                                                                                              |
-
-| **PDB Code** | **Organism**                        | **Enzyme**          | **Ligand/Notes**                                                                                                            |
-|--------------|-------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------|
 | [4CVK](https://www.rcsb.org/structure/4CVK)     | _Pseudomonas aeruginosa_ PAO1    | MurF               | With UDP-MurNAc-tripeptide (mDAP)                                                                                           |
 | [4CVM](https://www.rcsb.org/structure/4CVM)     | _Pseudomonas aeruginosa_ PAO1    | MurF               | With AMP-PNP and UDP-MurNAc-tripeptide (mDAP)                                                                                |
 | [4QF5](https://www.rcsb.org/structure/4QF5)     | _Acinetobacter baumannii_        | MurF               | With ATP                                                                                                                   |
