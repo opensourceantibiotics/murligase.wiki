@@ -64,9 +64,9 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + UAG                                                                                                              |
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + substrate    
 |
-| [4CVK](https://www.rcsb.org/structure/4CVK)     | _Pseudomonas aeruginosa_ PAO1    | MurF               | With UDP-MurNAc-tripeptide (mDAP)                                                                                           |
-| [4CVM](https://www.rcsb.org/structure/4CVM)     | _Pseudomonas aeruginosa_ PAO1    | MurF               | With AMP-PNP and UDP-MurNAc-tripeptide (mDAP)                                                                                |
-| [4QF5](https://www.rcsb.org/structure/4QF5)     | _Acinetobacter baumannii_        | MurF               | With ATP                                                                                                                   |
-| [4QDI](https://www.rcsb.org/structure/4QDI)     | _Acinetobacter baumannii_        | MurF               | With ATP + UDP                                                                                                             |
-| [3ZM5](https://www.rcsb.org/structure/3ZM5)     | _Streptococcus pneumoniae_ R6    | MurF               | With CYANOTHIOPHENE INHIBITOR IGM                                                                                           |
-| [3ZM6](https://www.rcsb.org/structure/3ZM6)     | _Streptococcus pneumoniae_ R6    | MurF               | With CYANOTHIOPHENE INHIBITOR 2GN                                                                                           |
+| 4CVK   | Pseudomonas aeruginosa PAO1 | MurF   | With UDP-MurNAc-tripeptide (mDAP)         |
+| 4CVM   | Pseudomonas aeruginosa PAO1 | MurF   | With AMP-PNP and UDP-MurNAc-tripeptide (mDAP) |
+| 4QF5   | Acinetobacter baumannii     | MurF   | With ATP                                  |
+| 4QDI   | Acinetobacter baumannii     | MurF   | With ATP + UDP                            |
+| 3ZM5   | Streptococcus pneumoniae R6 | MurF   | With CYANOTHIOPHENE INHIBITOR IGM         |
+| 3ZM6   | Streptococcus pneumoniae R6 | MurF   | With CYANOTHIOPHENE INHIBITOR 2GN         |
