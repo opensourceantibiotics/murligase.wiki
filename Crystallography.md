@@ -63,7 +63,6 @@ More latest details see [PDB & Fragalysis](https://github.com/opensourceantibiot
 | [2WTZ](https://www.rcsb.org/structure/2WTZ)     | _Mycobacterium tuberculosis_     | MurE               | With UAG                                                                                                                    |
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + UAG                                                                                                              |
 | [2XJA](https://www.rcsb.org/structure/2XJA)     | _Mycobacterium tuberculosis_     | MurE               | With ADP + substrate    
-|
 | [4CVK](https://www.rcsb.org/structure/4CVK) | Pseudomonas aeruginosa PAO1 | MurF   | With UDP-MurNAc-tripeptide (mDAP)         |
 | [4CVM](https://www.rcsb.org/structure/4CVM) | Pseudomonas aeruginosa PAO1 | MurF   | With AMP-PNP and UDP-MurNAc-tripeptide (mDAP) |
 | [4QF5](https://www.rcsb.org/structure/4QF5) | Acinetobacter baumannii     | MurF   | With ATP                                  |
