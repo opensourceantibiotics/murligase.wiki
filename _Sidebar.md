@@ -44,7 +44,7 @@
 ### [[SPR evaluation of WYH compounds]]
 ### [[Microbiology evaluation of WYH compounds]]
 
-### [[Enzymatic Inhibition evaluation of WYH compounds]]
+### [[Biochemical Assays of WYH compounds]]
 
 ### [[Crystallography]]
 
