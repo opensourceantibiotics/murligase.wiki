@@ -1,11 +1,17 @@
 # IC50s and KDs
 
 
+[IC50s.pptx](https://github.com/user-attachments/files/19291516/IC50s.pptx)
+[IC50.summaries.IC50.and.Ki.values.120324.pptx](https://github.com/user-attachments/files/19291518/IC50.summaries.IC50.and.Ki.values.120324.pptx)
 
 
+[Warwick open source contribution 090724.pptx](https://github.com/user-attachments/files/19291494/Warwick.open.source.contribution.090724.pptx)
 
 
+[3rd_round_shipments_AZ_chapter2_Yuhang Aug 2024-2.pptx](https://github.com/user-attachments/files/19291477/3rd_round_shipments_AZ_chapter2_Yuhang.Aug.2024-2.pptx)
 
+
+[Yuhang 4th round MuurC inhibitors 081024.1.pptx](https://github.com/user-attachments/files/19291476/Yuhang.4th.round.MuurC.inhibitors.081024.1.pptx)
 
 
 # Enzymatic Inhibition:
