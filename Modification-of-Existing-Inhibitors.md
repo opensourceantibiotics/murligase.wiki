@@ -32,7 +32,7 @@ An overlay of different species of MurC crystal structures (Pae MurC 8DOF (yello
 A structural overlay of ATP binding site from different Murs (A. baumannii, E. coli, and P. aeruginosa MurC–F ligase crystal structures with ADP bound) and a 2D illustration of their binding mode with ADP (with Pae MurD (PDB 7U35) as an example). The target helices are indicated by the yellow box. 
 
 
-@Yuhang-CADD's progress in the following routes for synthesizing **AZ leads** and further pyrazolopyrimidine analogues:
+@Yuhang-CADD's progress in the following routes for synthesizing **AZ hits** and further pyrazolopyrimidine analogues:
 
 
 Latest collection of AZ series biodata: [Find here](https://docs.google.com/spreadsheets/d/1LPFFPpNr6e6BsTX1GKkTgr84WCbT3ZSG47DjbhU2kxI/edit#gid=0)
