@@ -21,16 +21,10 @@ Some of the potential next steps were suggested as follows:
 3. Resistance work 
 
 
-
-
-
-Extra Data against Mycobacterium
-<img width="1147" alt="Screenshot 2025-03-17 at 16 05 02" src="https://github.com/user-attachments/assets/9ddc8860-7336-435f-a209-dcc6f094c94b" />
-
-
-
-
 Recent update from Laura:
 
 <img width="1206" alt="Screenshot 2024-11-12 at 13 28 27" src="https://github.com/user-attachments/assets/206abb8b-d1d6-4c74-a044-2874f09cbcee">
 
+Extra Data against Mycobacterium:
+
+<img width="1150" alt="Screenshot 2025-03-17 at 16 07 54" src="https://github.com/user-attachments/assets/201c9857-c9bf-4d25-84b6-3a9f4f4e5e6e" />
