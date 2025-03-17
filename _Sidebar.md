@@ -41,7 +41,7 @@
 ## AZ Efflux & Multi-targeting Series
 
 ### [[Modification of Existing Inhibitors]]
-### [[SPR evaluation of WYH compounds]]
+
 ### [[Microbiology Assays of WYH Compounds]]
 
 ### [[Biochemical Assays of WYH compounds]]
