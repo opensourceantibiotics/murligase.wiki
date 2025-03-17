@@ -1,4 +1,4 @@
-# SPR
+# SPR Assays:
 Latest update posted on [Issue #96](https://github.com/opensourceantibiotics/murligase/issues/96)
 
 Yuhang Wang synthesised compounds were tested for binding with PaMurC, PaMurD and PaMurE using SPR (Biacore T200).
