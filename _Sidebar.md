@@ -50,6 +50,8 @@
 
 ## Project Resources and Data
 
+### [[OSA ELN Collections]]
+
 ### [[CompChem Tools]]
 
 ### [[PDB and Fragalysis]]
