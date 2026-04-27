@@ -50,7 +50,7 @@
 
 ## Project Resources and Data
 
-### [[OSA ELN Collections]]
+### [[OSA Yuhang Wang ELN]]
 
 ### [[CompChem Tools]]
 
